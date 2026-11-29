@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "added": [
+    {
+      "title": "Account Management Executive",
+      "url": "https://careers.wolt.com/en/jobs/1/8419468",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    }
+  ],
+  "removed": [
+    {
+      "title": "Customer Success Manager",
+      "url": "https://career.hemnet.se/jobs/8660623-customer-success-manager",
+      "location": "",
+      "company": "Hemnet",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
+      "title": "Strategy & Operations Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/7483616",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Sales & Partnerships - Retail & New Verticals",
+      "url": "https://careers.wolt.com/en/jobs/1/8323413",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Software Engineer till Råsta Lake Systems",
+      "url": "https://needo.se/lediga-jobb/3313-software-engineer-till-rasta-lake-systems/?pnty_src=platsbanken",
+      "location": "Stockholm",
+      "company": "Needo Recruitment Sthlm AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ]
+}
