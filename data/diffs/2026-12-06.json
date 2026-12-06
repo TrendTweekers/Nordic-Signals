@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-06",
+  "compared_to": "2026-12-05",
+  "added_count": 12,
+  "removed_count": 9,
+  "added": [
+    {
+      "title": "מלקטים - וולט מרקט - נס ציונה",
+      "url": "https://careers.wolt.com/he/jobs/3/6739382",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "אחראי/ת משמרת נס ציונה (Shift Supervisor, Ness Ziona)",
+      "url": "https://careers.wolt.com/he/jobs/3/7474838",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Network and OT Engineer",
+      "url": "https://careers.reorbit.space/jobs/8230486-senior-network-and-ot-engineer",
+      "location": "",
+      "company": "ReOrbit",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Executive Assistant to the CEO",
+      "url": "https://careers.reorbit.space/jobs/8166234-executive-assistant-to-the-ceo",
+      "location": "",
+      "company": "ReOrbit",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Graduate GPU Hardware Verification Engineer",
+      "url": "https://careers.arm.com/emerging-talent",
+      "location": "Lund",
+      "company": "ARM Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Growth Design Engineer (UX, CRO & Frontend-utveckling)",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818631",
+      "location": "Stockholm",
+      "company": "MäklarOfferter Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Growth Design Engineer (UX, CRO & Frontend Development)",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818646",
+      "location": "Stockholm",
+      "company": "MäklarOfferter Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior mjukvaruutvecklare – Mission Planning & avancerade system",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818597",
+      "location": "Karlskoga",
+      "company": "NDP IT AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior systemutvecklare - AI och smart samhälle",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818591",
+      "location": "Sundsvall",
+      "company": "NDP IT AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "IT Security Engineer - Troax Group AB",
+      "url": "https://candidate.masterhelp.se/apply/4b8ec8fd-82a4-4615-bee9-7d9ece819981?ps=ams",
+      "location": "Jönköping",
+      "company": "Intensogruppen AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Integration engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818637",
+      "location": "Sollentuna",
+      "company": "DataBees AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Junior Sales Development Representitive",
+      "url": "https://faverli.com/jobs/medvisualize-eg-ab/junior-sales-development-representitive?src=platsbanken",
+      "location": "Solna",
+      "company": "Faverli AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ],
+  "removed": [
+    {
+      "title": "Key Account Manager",
+      "url": "https://career.hemnet.se/jobs/8660728-key-account-manager",
+      "location": "",
+      "company": "Hemnet",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
+      "title": "Payroll Lead",
+      "url": "https://jobs.ashbyhq.com/lovable/8fa6170d-847d-4059-b49a-a27a941ee9bc",
+      "location": "Stockholm",
+      "company": "Lovable",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
+      "title": "Product Partnership Manager",
+      "url": "https://jobs.ashbyhq.com/lovable/e1da289c-569e-4881-9ce7-a1d832071f2e",
+      "location": "Stockholm",
+      "company": "Lovable",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
+      "title": "DashOS Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8419173",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8352255",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Spacecraft Operations Engineer",
+      "url": "https://careers.reorbit.space/jobs/7632595-senior-spacecraft-operations-engineer",
+      "location": "",
+      "company": "ReOrbit",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Senior Flight Platform Software Engineer",
+      "url": "https://careers.reorbit.space/jobs/7189731-senior-flight-platform-software-engineer",
+      "location": "",
+      "company": "ReOrbit",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "IT Business Analyst - Underhåll & Eftermarknad",
+      "url": "https://www.aplitrak.com/?adid=bi5zdGVuYmVyZy42Mzc1My4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Karlskoga",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Nattreceptionist till hotell i Lund",
+      "url": "https://www.recruto.se/apps/listings/view/id/98000/tracking/5",
+      "location": "Lund",
+      "company": "Top Solution Security Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ]
+}
