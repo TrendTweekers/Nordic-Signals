@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T02:11:32.401723+00:00",
-  "total_jobs": 1556,
+  "scraped_at": "2026-12-16T17:01:06.204630+00:00",
+  "total_jobs": 1567,
   "jobs": [
     {
       "title": "Product Manager | Delivery Execution",
@@ -149,14 +149,14 @@
     },
     {
       "title": "Budbilschaufför",
-      "url": "https://career.instabee.com/jobs/8489502-budbilschauffor",
+      "url": "https://career.instabee.com/jobs/8489489-budbilschauffor",
       "location": "",
       "company": "Budbee",
       "country": "SE",
       "tier": "scale"
     },
     {
-      "title": "Show 14 more",
+      "title": "Show 12 more",
       "url": "https://career.instabee.com/jobs/show_more?page=2",
       "location": "",
       "company": "Budbee",
@@ -166,14 +166,6 @@
     {
       "title": "Tech Lead ARC Raiders",
       "url": "https://careers.embark-studios.com/jobs/8785992-tech-lead-arc-raiders",
-      "location": "",
-      "company": "Embark Studios",
-      "country": "SE",
-      "tier": "scale"
-    },
-    {
-      "title": "Technical Producer - Nexon HQ Europe",
-      "url": "https://careers.embark-studios.com/jobs/8760270-technical-producer-nexon-hq-europe",
       "location": "",
       "company": "Embark Studios",
       "country": "SE",
@@ -381,14 +373,14 @@
     },
     {
       "title": "Budbilschaufför",
-      "url": "https://career.instabee.com/jobs/8489502-budbilschauffor",
+      "url": "https://career.instabee.com/jobs/8489489-budbilschauffor",
       "location": "",
       "company": "Instabox",
       "country": "SE",
       "tier": "scale"
     },
     {
-      "title": "Show 14 more",
+      "title": "Show 12 more",
       "url": "https://career.instabee.com/jobs/show_more?page=2",
       "location": "",
       "company": "Instabox",
@@ -796,6 +788,14 @@
       "tier": "scale"
     },
     {
+      "title": "Inhoppsvikarie sökes till Aftonbladet - radio och video",
+      "url": "https://schibsted.teamtailor.com/sv/jobs/8895747-inhoppsvikarie-sokes-till-aftonbladet-radio-och-video",
+      "location": "",
+      "company": "Schibsted",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
       "title": "VG søker vikarer til Breaking",
       "url": "https://schibsted.teamtailor.com/no/jobs/8887023-vg-soker-vikarer-til-breaking",
       "location": "",
@@ -948,14 +948,6 @@
       "tier": "scale"
     },
     {
-      "title": "Stavanger Aftenblad ønsker sommervikarer",
-      "url": "https://schibsted.teamtailor.com/no/jobs/8708121-stavanger-aftenblad-onsker-sommervikarer",
-      "location": "",
-      "company": "Schibsted",
-      "country": "SE",
-      "tier": "scale"
-    },
-    {
       "title": "Show 9 more",
       "url": "https://schibsted.teamtailor.com/jobs/show_more?page=2",
       "location": "",
@@ -1030,14 +1022,6 @@
     {
       "title": "Content Intern",
       "url": "https://careers.acast.com/jobs/8851268-content-intern",
-      "location": "",
-      "company": "Acast",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
-      "title": "Senior PR & Events Manager, Europe",
-      "url": "https://careers.acast.com/jobs/8784894-senior-pr-events-manager-europe",
       "location": "",
       "company": "Acast",
       "country": "SE",
@@ -1150,14 +1134,6 @@
     {
       "title": "Accounting Lead",
       "url": "https://jobs.ashbyhq.com/neko-health/27244109-0ebb-4c10-9490-ed8a4c03b819",
-      "location": "Stockholm",
-      "company": "Neko Health",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
-      "title": "Biomedical Scientist",
-      "url": "https://jobs.ashbyhq.com/neko-health/8c46ef2d-58ad-4ca1-9a20-7ca9b3b60f19",
       "location": "Stockholm",
       "company": "Neko Health",
       "country": "SE",
@@ -1324,25 +1300,9 @@
       "tier": "growth"
     },
     {
-      "title": "Senior Mechanical Design Engineer",
-      "url": "https://jobs.ashbyhq.com/neko-health/aef8704f-0476-43df-abcf-d619654917d0",
-      "location": "Stockholm",
-      "company": "Neko Health",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
       "title": "Medical Assistant",
       "url": "https://jobs.ashbyhq.com/neko-health/d3dc483f-6daf-4d80-b1e8-7157d350ce56",
       "location": "Miami",
-      "company": "Neko Health",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
-      "title": "Data Scientist",
-      "url": "https://jobs.ashbyhq.com/neko-health/020e6bb8-f453-47e2-b12c-74088919da76",
-      "location": "Stockholm",
       "company": "Neko Health",
       "country": "SE",
       "tier": "growth"
@@ -1476,10 +1436,26 @@
       "tier": "growth"
     },
     {
+      "title": "Chefscontroller till Stim",
+      "url": "https://stim.teamtailor.com/jobs/8872483-chefscontroller-till-stim",
+      "location": "",
+      "company": "Stim",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
       "title": "New Sales Agent inom B2B",
       "url": "https://stim.teamtailor.com/jobs/8836316-new-sales-agent-inom-b2b",
       "location": "",
       "company": "Stim",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Warehouse Team Leader – Bologna",
+      "url": "https://careers.voi.com/jobs/8893187-warehouse-team-leader-bologna",
+      "location": "",
+      "company": "Voi",
       "country": "SE",
       "tier": "growth"
     },
@@ -1518,14 +1494,6 @@
     {
       "title": "Operatore Logistica e Riparazioni Bici Elettric...",
       "url": "https://careers.voi.com/jobs/8832486-operatore-logistica-e-riparazioni-bici-elettriche-bologna",
-      "location": "",
-      "company": "Voi",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
-      "title": "Fleet Specialist (Mechanic)- Gloucester",
-      "url": "https://careers.voi.com/jobs/8794308-fleet-specialist-mechanic-gloucester",
       "location": "",
       "company": "Voi",
       "country": "SE",
@@ -1580,6 +1548,14 @@
       "tier": "growth"
     },
     {
+      "title": "Fleet Specialist - Helsinki",
+      "url": "https://careers.voi.com/jobs/8898468-fleet-specialist-helsinki",
+      "location": "",
+      "company": "Voi",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
       "title": "Driver / Fahrer (m/w/d)",
       "url": "https://careers.voi.com/jobs/8886990-driver-fahrer-m-w-d",
       "location": "",
@@ -1614,14 +1590,6 @@
     {
       "title": "Site Manager (m/w/d)",
       "url": "https://careers.voi.com/jobs/8853817-site-manager-m-w-d",
-      "location": "",
-      "company": "Voi",
-      "country": "SE",
-      "tier": "growth"
-    },
-    {
-      "title": "Talent Acquisition Representative",
-      "url": "https://careers.voi.com/jobs/8846904-talent-acquisition-representative",
       "location": "",
       "company": "Voi",
       "country": "SE",
@@ -1820,14 +1788,6 @@
       "tier": "early"
     },
     {
-      "title": "Finnish Influencer Marketing Specialist",
-      "url": "https://career.anyfin.com/jobs/8692122-finnish-influencer-marketing-specialist",
-      "location": "",
-      "company": "Anyfin",
-      "country": "SE",
-      "tier": "early"
-    },
-    {
       "title": "Market Expansion Lead, Italy",
       "url": "https://career.anyfin.com/jobs/8672778-market-expansion-lead-italy",
       "location": "",
@@ -1894,6 +1854,14 @@
     {
       "title": "Communications & Content Lead",
       "url": "https://career.anyfin.com/jobs/8761341-communications-content-lead",
+      "location": "",
+      "company": "Anyfin",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
+      "title": "Finnish Influencer Marketing Specialist",
+      "url": "https://career.anyfin.com/jobs/8692122-finnish-influencer-marketing-specialist",
       "location": "",
       "company": "Anyfin",
       "country": "SE",
@@ -2088,6 +2056,22 @@
       "url": "https://jobs.ashbyhq.com/flox/87f6bc08-b01d-47ad-bad3-5fd74b7c60c9",
       "location": "Remote",
       "company": "Flox",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
+      "title": "Field & Partner Marketing Specialist - AMER",
+      "url": "https://jobs.funnel.io/jobs/8895983-field-partner-marketing-specialist-amer",
+      "location": "",
+      "company": "Funnel",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
+      "title": "Measurement Consultant",
+      "url": "https://jobs.funnel.io/jobs/8893301-measurement-consultant",
+      "location": "",
+      "company": "Funnel",
       "country": "SE",
       "tier": "early"
     },
@@ -2812,7 +2796,7 @@
       "tier": "early"
     },
     {
-      "title": "Account Executive Enterprise",
+      "title": "Account Executive ",
       "url": "https://jobs.ashbyhq.com/legora/90dd913a-e194-4575-8d56-6ddd95cc5603",
       "location": "Atlanta",
       "company": "Legora",
@@ -2820,7 +2804,7 @@
       "tier": "early"
     },
     {
-      "title": "Account Executive Mid-Market",
+      "title": "Account Executive ",
       "url": "https://jobs.ashbyhq.com/legora/20e5f551-baaf-4e37-a537-28a8f7dcbda4",
       "location": "Atlanta",
       "company": "Legora",
@@ -3164,6 +3148,14 @@
       "tier": "early"
     },
     {
+      "title": "Director of Credit Modelling",
+      "url": "https://jobs.qred.com/jobs/8870764-director-of-credit-modelling",
+      "location": "",
+      "company": "Qred",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
       "title": "Senior Credit Risk Analyst",
       "url": "https://jobs.qred.com/jobs/8860360-senior-credit-risk-analyst",
       "location": "",
@@ -3214,22 +3206,6 @@
     {
       "title": "Backend Developer (TypeScript)",
       "url": "https://jobs.qred.com/jobs/8608272-backend-developer-typescript",
-      "location": "",
-      "company": "Qred",
-      "country": "SE",
-      "tier": "early"
-    },
-    {
-      "title": "Underwriting Representative - Norwegian or Dani...",
-      "url": "https://jobs.qred.com/jobs/8607878-underwriting-representative-norwegian-or-danish-speaking",
-      "location": "",
-      "company": "Qred",
-      "country": "SE",
-      "tier": "early"
-    },
-    {
-      "title": "Customer Representative - Norwegian or Danish s...",
-      "url": "https://jobs.qred.com/jobs/8607800-customer-representative-norwegian-or-danish-speaking",
       "location": "",
       "company": "Qred",
       "country": "SE",
@@ -3404,6 +3380,14 @@
       "tier": "early"
     },
     {
+      "title": "Analytics Engineer, Financial Data",
+      "url": "https://career.sellpy.se/jobs/8894627-analytics-engineer-financial-data",
+      "location": "",
+      "company": "Sellpy",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
       "title": "Site Manager, Rosersberg",
       "url": "https://career.sellpy.se/jobs/8873252-site-manager-rosersberg",
       "location": "",
@@ -3512,14 +3496,6 @@
       "url": "https://jobs.volumental.com/jobs/8465555-senior-people-partner",
       "location": "",
       "company": "Volumental",
-      "country": "SE",
-      "tier": "early"
-    },
-    {
-      "title": "Senior Solutions Specialist",
-      "url": "https://careers.younium.com/jobs/8310483-senior-solutions-specialist",
-      "location": "",
-      "company": "Younium",
       "country": "SE",
       "tier": "early"
     },
@@ -4012,6 +3988,14 @@
       "tier": "scale"
     },
     {
+      "title": "Program Manager",
+      "url": "https://jobs.ashbyhq.com/iceye/5b5c9b26-194c-402d-a46f-9d651ca7237e",
+      "location": "United Arab Emirates",
+      "company": "ICEYE",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
       "title": "RF / Hardware Engineer Constellation X-Lab",
       "url": "https://jobs.ashbyhq.com/iceye/cd7e0449-3f24-45ed-8c09-6153c0d02980",
       "location": "Valencia",
@@ -4100,16 +4084,16 @@
       "tier": "scale"
     },
     {
-      "title": "Buyer (Electronics & Comms)",
-      "url": "https://jobs.ashbyhq.com/iceye/f918a82e-d1c5-4482-9d1c-f3f29040c3bb",
+      "title": "AI Solutions Engineer",
+      "url": "https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8",
       "location": "Espoo",
       "company": "ICEYE",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Talent Attraction Coordinator",
-      "url": "https://jobs.ashbyhq.com/iceye/cb818b4c-b021-421a-8464-e4d60b41d62e",
+      "title": "Buyer (Electronics & Comms)",
+      "url": "https://jobs.ashbyhq.com/iceye/f918a82e-d1c5-4482-9d1c-f3f29040c3bb",
       "location": "Espoo",
       "company": "ICEYE",
       "country": "FI",
@@ -4340,7 +4324,7 @@
       "tier": "scale"
     },
     {
-      "title": "IP Specialist (Technical)",
+      "title": "Patent Engineer (Technical)",
       "url": "https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd",
       "location": "Espoo",
       "company": "ICEYE",
@@ -4380,9 +4364,41 @@
       "tier": "scale"
     },
     {
-      "title": "T&E Specialist (Travel and Expense) ",
-      "url": "https://jobs.ashbyhq.com/iceye/46ea76b4-d6d3-4609-a311-0a39781403ed",
+      "title": "Program Manager",
+      "url": "https://jobs.ashbyhq.com/iceye/4a1a3b22-abfc-478f-9897-f20bb7a959a4",
       "location": "Espoo",
+      "company": "ICEYE",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Program Manager",
+      "url": "https://jobs.ashbyhq.com/iceye/c1fff2d2-baab-497e-b84e-6cef8483a1b6",
+      "location": "UK",
+      "company": "ICEYE",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Mechanical Test Engineer",
+      "url": "https://jobs.ashbyhq.com/iceye/41f85e8c-a739-44df-8dc0-227de43176c0",
+      "location": "Valencia",
+      "company": "ICEYE",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Global QMS Manager",
+      "url": "https://jobs.ashbyhq.com/iceye/db2f7ca1-5a02-47ba-adaa-5fc9efc9286e",
+      "location": "Espoo, Valencia, Warsaw",
+      "company": "ICEYE",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Remote Pilot, Solar Stratospheric Aircraft (HAPS)",
+      "url": "https://jobs.ashbyhq.com/iceye/28d074d5-b04c-4d0b-9364-c273f8f1d7e1",
+      "location": "Valencia",
       "company": "ICEYE",
       "country": "FI",
       "tier": "scale"
@@ -4484,16 +4500,56 @@
       "tier": "scale"
     },
     {
-      "title": "Serbian-Speaking Customer Support Associate (Full-Time, Belgrade)",
-      "url": "https://careers.wolt.com/en/jobs/1/7921110",
+      "title": "Interim Store Team Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/8494372",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Strategy & Operations Associate Manager, Integrity - Rider Fraud",
-      "url": "https://careers.wolt.com/en/jobs/1/8437638",
+      "title": "Software Engineering Summer Internship 2027 (Helsinki)",
+      "url": "https://careers.wolt.com/en/jobs/1/8414461",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Engineering Manager, Growth Pod (New Verticals Retail)",
+      "url": "https://careers.wolt.com/en/jobs/1/8484980",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Software Engineer, Support Engineering",
+      "url": "https://careers.wolt.com/en/jobs/1/8262197",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Advertising Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/7865639",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Advertising Sales, Non-Endemic Brands",
+      "url": "https://careers.wolt.com/en/jobs/1/8009734",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "מלקטים - וולט מרקט - נס ציונה",
+      "url": "https://careers.wolt.com/he/jobs/3/6739382",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -4668,32 +4724,56 @@
       "tier": "scale"
     },
     {
-      "title": "Field sales Specialist - DashOS",
-      "url": "https://careers.wolt.com/en/jobs/5/8467448",
+      "title": "Account Executive",
+      "url": "https://careers.wolt.com/en/jobs/1/8155294",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Engineering Manager, Cx App Foundations",
-      "url": "https://careers.wolt.com/en/jobs/1/8232795",
+      "title": "Account Management Executive",
+      "url": "https://careers.wolt.com/en/jobs/1/8419468",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Engineering Manager, Growth Pod (New Verticals Retail)",
-      "url": "https://careers.wolt.com/en/jobs/1/8484980",
+      "title": "Account Management Specialist, Retail",
+      "url": "https://careers.wolt.com/en/jobs/1/8487760",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Customer Support Associate (Hungarian speaking)",
-      "url": "https://careers.wolt.com/en/jobs/1/8050398",
+      "title": "Account Management Specialist, Retail",
+      "url": "https://careers.wolt.com/en/jobs/1/8417660",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Account Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8443137",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Account Manager, Restaurant",
+      "url": "https://careers.wolt.com/en/jobs/1/8324810",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Account Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8473245",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -4708,6 +4788,390 @@
       "tier": "scale"
     },
     {
+      "title": "Ads & Promotions Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8416824",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Ads & Promotions Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8387808",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Advertising Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8392624",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Albanian Speaking - Customer Support Associate (full-time)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693432",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Area Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/7983009",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Area Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8356106",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Area Representative",
+      "url": "https://careers.wolt.com/en/jobs/1/7926234",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Asset Protection and Safety Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8472847",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Associate, DashOS",
+      "url": "https://careers.wolt.com/en/jobs/1/8462120",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "B2B Demand Generation Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8177557",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "B2B Demand Generation Specialist - Finland",
+      "url": "https://careers.wolt.com/en/jobs/1/8430322",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Buda",
+      "url": "https://careers.wolt.com/en/jobs/1/7946488",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Budapest",
+      "url": "https://careers.wolt.com/en/jobs/1/8349382",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Dél-Pest",
+      "url": "https://careers.wolt.com/en/jobs/1/7946494",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Lehel",
+      "url": "https://careers.wolt.com/en/jobs/1/7946499",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Óbuda",
+      "url": "https://careers.wolt.com/en/jobs/1/7946558",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Bolti munkatárs - Wolt Market Zugló",
+      "url": "https://careers.wolt.com/en/jobs/1/7946684",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Catalog Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8412137",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Category Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8353583",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Category Specialist (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8314029",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Consumer Growth, Strategy Manager CEE",
+      "url": "https://careers.wolt.com/en/jobs/1/8419084",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Consumer Growth, Strategy Manager CEE - Czechia",
+      "url": "https://careers.wolt.com/en/jobs/1/8430141",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Content Associate - Fixed term",
+      "url": "https://careers.wolt.com/en/jobs/1/8334060",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8395399",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Associate (Full-time)",
+      "url": "https://careers.wolt.com/en/jobs/1/7649595",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Associate (Full-time, Remote)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693465",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Associate (Hungarian speaking)",
+      "url": "https://careers.wolt.com/en/jobs/1/8050398",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/8378862",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Customer Support Team Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/7981867",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "DashOS Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8418791",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "DashOS Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8417299",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "DashOs Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8420322",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "DashOS Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8420411",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Delivery Courier (Employed), Courier Operations",
+      "url": "https://careers.wolt.com/en/jobs/1/8171453",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "EDI Program Manager (WM) (Fixed Term)",
+      "url": "https://careers.wolt.com/en/jobs/1/8429465",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Engineering Manager - Chat Platform",
+      "url": "https://careers.wolt.com/en/jobs/1/8352589",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Engineering Manager, Cx App Foundations",
+      "url": "https://careers.wolt.com/en/jobs/1/8232795",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Engineering Manager - Unified Platform",
+      "url": "https://careers.wolt.com/en/jobs/1/8245396",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "English-Speaking Support Associate (Full-time - Remote)",
+      "url": "https://careers.wolt.com/en/jobs/1/7921174",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "English speaking Support Associate (Part-Time, Remote)",
+      "url": "https://careers.wolt.com/en/jobs/1/7943989",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Key Account Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8473855",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Partner Manager, Commerce Platform",
+      "url": "https://careers.wolt.com/en/jobs/1/8446694",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Sales Manager, Commerce Platform",
+      "url": "https://careers.wolt.com/en/jobs/1/8443164",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Sales Manager, Retail",
+      "url": "https://careers.wolt.com/en/jobs/1/8468577",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Enterprise Sales Manager - Wolt Benefits",
+      "url": "https://careers.wolt.com/en/jobs/1/8201361",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Estonian Speaking Customer Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/7939001",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Field Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8327841",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Field sales Specialist - DashOS",
+      "url": "https://careers.wolt.com/en/jobs/1/8467232",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
       "title": "Grocery Associate",
       "url": "https://careers.wolt.com/en/jobs/1/6694589",
       "location": "",
@@ -4716,16 +5180,368 @@
       "tier": "scale"
     },
     {
-      "title": "Software Engineer",
-      "url": "https://careers.wolt.com/en/jobs/1/8159098",
+      "title": "Grocery Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/7547321",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Store Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8078781",
+      "title": "Grocery Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6694486",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6822282",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6693549",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6693690",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate - Praha",
+      "url": "https://careers.wolt.com/en/jobs/1/6694988",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate (under 18 years old)",
+      "url": "https://careers.wolt.com/en/jobs/1/6886954",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate (under 18 years old)",
+      "url": "https://careers.wolt.com/en/jobs/1/6873252",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate (under 18 years old)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693554",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate - Wolt Market (full-time)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693347",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate - Youth Workers",
+      "url": "https://careers.wolt.com/en/jobs/1/8237035",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate - Youth Workers",
+      "url": "https://careers.wolt.com/en/jobs/1/6694964",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Associate - Zagreb",
+      "url": "https://careers.wolt.com/en/jobs/1/6693511",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Shift Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/7946433",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Shift Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/8064863",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Shift Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/7564553",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Store Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6694824",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Store Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6693501",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery Store Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6693771",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Grocery/Warehouse Associate - შეკვეთების შემგროვებელი/საწყობის თანამშრომელი",
+      "url": "https://careers.wolt.com/en/jobs/1/7984718",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Head of Account Management",
+      "url": "https://careers.wolt.com/en/jobs/1/8438444",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "HR Advisor",
+      "url": "https://careers.wolt.com/en/jobs/1/8469018",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "HR Operations Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8377764",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "HR Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8468167",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Inside Sales Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8464215",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Intern Merchant Account Management ENT",
+      "url": "https://careers.wolt.com/en/jobs/1/8405424",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Junior Account Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8484911",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Latvian Speaking Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6693563",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Legal Counsel",
+      "url": "https://careers.wolt.com/en/jobs/1/8443185",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
+      "url": "https://careers.wolt.com/en/jobs/1/8419486",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
+      "url": "https://careers.wolt.com/en/jobs/1/8419488",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
+      "url": "https://careers.wolt.com/en/jobs/1/8419487",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Marketing Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8188371",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Marketing Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8417136",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Merchant Compliance Administrator",
+      "url": "https://careers.wolt.com/en/jobs/1/7824072",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Merchant Onboarding Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8413517",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Operations Associate, Courier Onboarding",
+      "url": "https://careers.wolt.com/en/jobs/1/8392867",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Operations Associate, Trust and Safety",
+      "url": "https://careers.wolt.com/en/jobs/1/8443149",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Payroll Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8417864",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "People Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8385335",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "People Associate - Working Student",
+      "url": "https://careers.wolt.com/en/jobs/1/8395841",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Platform Business Partner",
+      "url": "https://careers.wolt.com/en/jobs/1/8230434",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Product Manager, Discovery",
+      "url": "https://careers.wolt.com/en/jobs/1/8164157",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Product Manager, Discovery - Germany",
+      "url": "https://careers.wolt.com/en/jobs/1/8429233",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Radnik u prodavnici - Dorćol, Voždovac, Novi Beograd, Banovo Brdo, Centar, Vračar",
+      "url": "https://careers.wolt.com/en/jobs/1/7926130",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Radnik u Prodavnici - Novi Sad",
+      "url": "https://careers.wolt.com/en/jobs/1/8112152",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -4756,16 +5572,160 @@
       "tier": "scale"
     },
     {
-      "title": "Merchant Compliance Administrator",
-      "url": "https://careers.wolt.com/en/jobs/1/7824072",
+      "title": "Restaurant Onboarding Associate, German Speaking",
+      "url": "https://careers.wolt.com/en/jobs/1/6693613",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "נציגי שירות בצ׳אט- חיפה",
-      "url": "https://careers.wolt.com/he/jobs/3/6854753",
+      "title": "Retail Grocery Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6797490",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Grocery Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6694528",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Grocery Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6739452",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Grocery Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6693444",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Grocery Assistant",
+      "url": "https://careers.wolt.com/en/jobs/1/6694523",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8412032",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8434461",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8428798",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retention Marketing Lead (Maternity Cover)",
+      "url": "https://careers.wolt.com/en/jobs/1/8456216",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Russian Speaking Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6693713",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8417130",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8185760",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8355075",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8472726",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8416715",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8463506",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8462716",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8276119",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Manager, DashOS",
+      "url": "https://careers.wolt.com/en/jobs/1/8391680",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -4780,16 +5740,440 @@
       "tier": "scale"
     },
     {
-      "title": "Customer Support Associate (Full-time, Remote)",
-      "url": "https://careers.wolt.com/en/jobs/1/6693465",
+      "title": "Sales Manager, DashOS (m/w/d)",
+      "url": "https://careers.wolt.com/en/jobs/1/8416870",
       "location": "",
       "company": "Wolt",
       "country": "FI",
       "tier": "scale"
     },
     {
-      "title": "Enterprise Advertising Sales - Retail Media",
-      "url": "https://careers.wolt.com/en/jobs/1/7865639",
+      "title": "Sales Manager (Vietnamese Speaker)",
+      "url": "https://careers.wolt.com/en/jobs/1/8317591",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Partnership Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8420578",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8457862",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Sales Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8446446",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Account Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8245854",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Ads & Promotions Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8433138",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Backend Engineer(Go), Storage Platform",
+      "url": "https://careers.wolt.com/en/jobs/1/8037849",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Business Systems Analyst, Time & Absence",
+      "url": "https://careers.wolt.com/en/jobs/1/8457840",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Business Systems Analyst, Workday HCM Core & Reporting",
+      "url": "https://careers.wolt.com/en/jobs/1/8456347",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior DashOS Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8429395",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Full-Stack Engineer (Backend-focused)",
+      "url": "https://careers.wolt.com/en/jobs/1/8102879",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Internal Controls Specialist",
+      "url": "https://careers.wolt.com/en/jobs/1/8434473",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Key Account Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8203814",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Specialist, Market Planning",
+      "url": "https://careers.wolt.com/en/jobs/1/8430232",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Specialist, Market Planning",
+      "url": "https://careers.wolt.com/en/jobs/1/8219943",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior Technical Recruiter",
+      "url": "https://careers.wolt.com/en/jobs/1/8445861",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Serbian-Speaking Customer Support Associate (Full-Time, Belgrade)",
+      "url": "https://careers.wolt.com/en/jobs/1/7921110",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Serbian-Speaking Support Associate (Full-Time, Kragujevac)",
+      "url": "https://careers.wolt.com/en/jobs/1/7963063",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Serbian-Speaking Support Associate (Part-Time, Belgrade)",
+      "url": "https://careers.wolt.com/en/jobs/1/7921169",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Serbian-Speaking Support Associate (Part-Time, Kragujevac)",
+      "url": "https://careers.wolt.com/en/jobs/1/7921246",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Shift Lead - Wolt Market Buda",
+      "url": "https://careers.wolt.com/en/jobs/1/8377580",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://careers.wolt.com/en/jobs/1/8159098",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://careers.wolt.com/en/jobs/1/7758312",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Software Engineer III (Backend) - Wolt+",
+      "url": "https://careers.wolt.com/en/jobs/1/8441740",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "SSC Support Team Lead-Remote",
+      "url": "https://careers.wolt.com/en/jobs/1/7388662",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/7218515",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8053491",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8174309",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8078781",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager (WM)",
+      "url": "https://careers.wolt.com/en/jobs/1/8400342",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Store Manager (Wolt Market)",
+      "url": "https://careers.wolt.com/en/jobs/1/8346566",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Strategy & Operations Associate Manager, Integrity - Rider Fraud",
+      "url": "https://careers.wolt.com/en/jobs/1/8437638",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Strategy & Operations Senior Manager, Growth Partnerships + New Audiences",
+      "url": "https://careers.wolt.com/en/jobs/1/8166941",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/6693568",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate - Fulltime/Student- Ljubljana",
+      "url": "https://careers.wolt.com/en/jobs/1/6693504",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate / Kundenservice (m/w/d) in Teilzeit (Englisch C1 und Deutsch C1)",
+      "url": "https://careers.wolt.com/en/jobs/1/6694018",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate / Kundenservice (m/w/d) in Vollzeit (Englisch C1 und Deutsch C1)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693683",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate (Part-time)",
+      "url": "https://careers.wolt.com/en/jobs/1/7367106",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate (Part-Time)",
+      "url": "https://careers.wolt.com/en/jobs/1/6999015",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Associate (Part -Time Remote)",
+      "url": "https://careers.wolt.com/en/jobs/1/6693496",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support Manager (Shared Service Center)",
+      "url": "https://careers.wolt.com/en/jobs/1/8087724",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Support team Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/8359188",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Tax Technology Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8419385",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Tax Technology Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8419388",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Team lead, People Services",
+      "url": "https://careers.wolt.com/en/jobs/1/8331625",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Training Team Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8185290",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Trust and Safety Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8173457",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Workplace Coordinator",
+      "url": "https://careers.wolt.com/en/jobs/1/8230253",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Workplace Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8233003",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Workplace Manager, Albania",
+      "url": "https://careers.wolt.com/en/jobs/1/8265361",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Workplace Manager, Czechia",
+      "url": "https://careers.wolt.com/en/jobs/1/8261826",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "אחראי/ת משמרת אשדוד (Shift Supervisor, Ashdod)",
+      "url": "https://careers.wolt.com/en/jobs/1/7443195",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "מלקטים - וולט מרקט - כפר סבא",
+      "url": "https://careers.wolt.com/en/jobs/1/6739407",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "מלקטים- וולט מרקט- רחובות",
+      "url": "https://careers.wolt.com/en/jobs/1/6739378",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -5076,14 +6460,6 @@
       "tier": "scale"
     },
     {
-      "title": "מלקטים - וולט מרקט - נס ציונה",
-      "url": "https://careers.wolt.com/he/jobs/3/6739382",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
       "title": "מלקטים-וולט מרקט- נתניה (פולג)",
       "url": "https://careers.wolt.com/he/jobs/3/6693395",
       "location": "",
@@ -5156,6 +6532,14 @@
       "tier": "scale"
     },
     {
+      "title": "נציגי שירות בצ׳אט- חיפה",
+      "url": "https://careers.wolt.com/he/jobs/3/6854753",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
       "title": "נציגי שירות בצ׳אט - תל אביב",
       "url": "https://careers.wolt.com/he/jobs/3/6693375",
       "location": "",
@@ -5164,1360 +6548,8 @@
       "tier": "scale"
     },
     {
-      "title": "Account Executive",
-      "url": "https://careers.wolt.com/en/jobs/1/8155294",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Account Management Executive",
-      "url": "https://careers.wolt.com/en/jobs/1/8419468",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Account Management Specialist, Retail",
-      "url": "https://careers.wolt.com/en/jobs/1/8417660",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Account Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8443137",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Account Manager, Restaurant",
-      "url": "https://careers.wolt.com/en/jobs/1/8324810",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Account Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8473245",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Ads & Promotions Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8416824",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Ads & Promotions Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8387808",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Advertising Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8392624",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Area Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8356106",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Area Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/7983009",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Area Representative",
-      "url": "https://careers.wolt.com/en/jobs/1/7926234",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Asset Protection and Safety Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8472847",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Associate, DashOS",
-      "url": "https://careers.wolt.com/en/jobs/1/8462120",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "B2B Demand Generation Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8177557",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "B2B Demand Generation Specialist - Finland",
-      "url": "https://careers.wolt.com/en/jobs/1/8430322",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "B2B Marketing Automation Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8355824",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Buda",
-      "url": "https://careers.wolt.com/en/jobs/1/7946488",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Budapest",
-      "url": "https://careers.wolt.com/en/jobs/1/8349382",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Dél-Pest",
-      "url": "https://careers.wolt.com/en/jobs/1/7946494",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Lehel",
-      "url": "https://careers.wolt.com/en/jobs/1/7946499",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Óbuda",
-      "url": "https://careers.wolt.com/en/jobs/1/7946558",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Bolti munkatárs - Wolt Market Zugló",
-      "url": "https://careers.wolt.com/en/jobs/1/7946684",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Catalog Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8412137",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Category Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8353583",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Consumer Growth, Strategy Manager CEE",
-      "url": "https://careers.wolt.com/en/jobs/1/8419084",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Consumer Growth, Strategy Manager CEE - Czechia",
-      "url": "https://careers.wolt.com/en/jobs/1/8430141",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Content Associate - Fixed term",
-      "url": "https://careers.wolt.com/en/jobs/1/8334060",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Customer Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8395399",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Customer Support Associate (Full-time)",
-      "url": "https://careers.wolt.com/en/jobs/1/7649595",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Customer Support Lead",
-      "url": "https://careers.wolt.com/en/jobs/1/8378862",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Customer Support Team Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/7981867",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "DashOS Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8418791",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "DashOS Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8417299",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "DashOs Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8420322",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "DashOS Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8420411",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Delivery Courier (Employed), Courier Operations",
-      "url": "https://careers.wolt.com/en/jobs/1/8171453",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "EDI Program Manager (WM) (Fixed Term)",
-      "url": "https://careers.wolt.com/en/jobs/1/8429465",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Engineering Manager - Chat Platform",
-      "url": "https://careers.wolt.com/en/jobs/1/8352589",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Engineering Manager - Unified Platform",
-      "url": "https://careers.wolt.com/en/jobs/1/8245396",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "English-Speaking Support Associate (Full-time - Remote)",
-      "url": "https://careers.wolt.com/en/jobs/1/7921174",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "English speaking Support Associate (Part-Time, Remote)",
-      "url": "https://careers.wolt.com/en/jobs/1/7943989",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Enterprise Key Account Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8473855",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Enterprise Partner Manager, Commerce Platform",
-      "url": "https://careers.wolt.com/en/jobs/1/8446694",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Enterprise Sales Manager, Commerce Platform",
-      "url": "https://careers.wolt.com/en/jobs/1/8443164",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Enterprise Sales Manager, Retail",
-      "url": "https://careers.wolt.com/en/jobs/1/8468577",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Enterprise Sales Manager - Wolt Benefits",
-      "url": "https://careers.wolt.com/en/jobs/1/8201361",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Estonian Speaking Customer Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/7939001",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Field Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8327841",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
       "title": "Field sales Specialist - DashOS",
-      "url": "https://careers.wolt.com/en/jobs/1/8467232",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6694486",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/7547321",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6822282",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6693549",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6693690",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate - Praha",
-      "url": "https://careers.wolt.com/en/jobs/1/6694988",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate (under 18 years old)",
-      "url": "https://careers.wolt.com/en/jobs/1/6873252",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate (under 18 years old)",
-      "url": "https://careers.wolt.com/en/jobs/1/6693554",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate (under 18 years old)",
-      "url": "https://careers.wolt.com/en/jobs/1/6886954",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate - Wolt Market (full-time)",
-      "url": "https://careers.wolt.com/en/jobs/1/6693347",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate - Youth Workers",
-      "url": "https://careers.wolt.com/en/jobs/1/8237035",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate - Youth Workers",
-      "url": "https://careers.wolt.com/en/jobs/1/6694964",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Associate - Zagreb",
-      "url": "https://careers.wolt.com/en/jobs/1/6693511",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Shift Lead",
-      "url": "https://careers.wolt.com/en/jobs/1/7946433",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Shift Lead",
-      "url": "https://careers.wolt.com/en/jobs/1/7564553",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Shift Lead",
-      "url": "https://careers.wolt.com/en/jobs/1/8064863",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Store Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6694824",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Store Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6693771",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery Store Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6693501",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Grocery/Warehouse Associate - შეკვეთების შემგროვებელი/საწყობის თანამშრომელი",
-      "url": "https://careers.wolt.com/en/jobs/1/7984718",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Head of Account Management",
-      "url": "https://careers.wolt.com/en/jobs/1/8438444",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "HR Advisor",
-      "url": "https://careers.wolt.com/en/jobs/1/8469018",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "HR Operations Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8377764",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "HR Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8468167",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Inside Sales Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8464215",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Intern Merchant Account Management ENT",
-      "url": "https://careers.wolt.com/en/jobs/1/8405424",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Junior Account Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8484911",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Latvian Speaking Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6693563",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Legal Counsel",
-      "url": "https://careers.wolt.com/en/jobs/1/8443185",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
-      "url": "https://careers.wolt.com/en/jobs/1/8419487",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
-      "url": "https://careers.wolt.com/en/jobs/1/8419488",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
-      "url": "https://careers.wolt.com/en/jobs/1/8419486",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Marketing Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8417136",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Marketing Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8188371",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Menu Growth Senior Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8334625",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Menu Growth Senior Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8337510",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Menu Growth Senior Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8336823",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Menu Growth Senior Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8306176",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Merchant Onboarding Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8413517",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Operations Associate, Courier Onboarding",
-      "url": "https://careers.wolt.com/en/jobs/1/8392867",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Operations Associate, Trust and Safety",
-      "url": "https://careers.wolt.com/en/jobs/1/8443149",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Payroll Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8417864",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "People Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8385335",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "People Associate - Working Student",
-      "url": "https://careers.wolt.com/en/jobs/1/8395841",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Platform Business Partner",
-      "url": "https://careers.wolt.com/en/jobs/1/8230434",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Product Manager, Discovery",
-      "url": "https://careers.wolt.com/en/jobs/1/8164157",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Product Manager, Discovery - Germany",
-      "url": "https://careers.wolt.com/en/jobs/1/8429233",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Radnik u prodavnici - Dorćol, Voždovac, Novi Beograd, Banovo Brdo, Centar, Vračar",
-      "url": "https://careers.wolt.com/en/jobs/1/7926130",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Radnik u Prodavnici - Novi Sad",
-      "url": "https://careers.wolt.com/en/jobs/1/8112152",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Restaurant Onboarding Associate, German Speaking",
-      "url": "https://careers.wolt.com/en/jobs/1/6693613",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Grocery Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6797490",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Grocery Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6693444",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Grocery Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6739452",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Grocery Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6694523",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Grocery Assistant",
-      "url": "https://careers.wolt.com/en/jobs/1/6694528",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8434461",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8428798",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retail Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8412032",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Retention Marketing Lead (Maternity Cover)",
-      "url": "https://careers.wolt.com/en/jobs/1/8456216",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Russian Speaking Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6693713",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8355075",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8472726",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8417130",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8185760",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8462716",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8463506",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8416715",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8276119",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager, DashOS",
-      "url": "https://careers.wolt.com/en/jobs/1/8391680",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager, DashOS (m/w/d)",
-      "url": "https://careers.wolt.com/en/jobs/1/8416870",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Manager (Vietnamese Speaker)",
-      "url": "https://careers.wolt.com/en/jobs/1/8317591",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Partnership Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8420578",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8457862",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Sales Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8446446",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Account Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8245854",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Ads & Promotions Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8433138",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Backend Engineer(Go), Storage Platform",
-      "url": "https://careers.wolt.com/en/jobs/1/8037849",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Business Systems Analyst, Time & Absence",
-      "url": "https://careers.wolt.com/en/jobs/1/8457840",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Business Systems Analyst, Workday HCM Core & Reporting",
-      "url": "https://careers.wolt.com/en/jobs/1/8456347",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior DashOS Sales Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8429395",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Full-Stack Engineer (Backend-focused)",
-      "url": "https://careers.wolt.com/en/jobs/1/8102879",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Internal Controls Specialist",
-      "url": "https://careers.wolt.com/en/jobs/1/8434473",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Key Account Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8203814",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Specialist, Market Planning",
-      "url": "https://careers.wolt.com/en/jobs/1/8219943",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Specialist, Market Planning",
-      "url": "https://careers.wolt.com/en/jobs/1/8430232",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Senior Technical Recruiter",
-      "url": "https://careers.wolt.com/en/jobs/1/8445861",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Serbian-Speaking Support Associate (Full-Time, Kragujevac)",
-      "url": "https://careers.wolt.com/en/jobs/1/7963063",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Serbian-Speaking Support Associate (Part-Time, Belgrade)",
-      "url": "https://careers.wolt.com/en/jobs/1/7921169",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Serbian-Speaking Support Associate (Part-Time, Kragujevac)",
-      "url": "https://careers.wolt.com/en/jobs/1/7921246",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Shift Lead - Wolt Market Buda",
-      "url": "https://careers.wolt.com/en/jobs/1/8377580",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://careers.wolt.com/en/jobs/1/7758312",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Software Engineer III (Backend) - Wolt+",
-      "url": "https://careers.wolt.com/en/jobs/1/8441740",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Store Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/7218515",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Store Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8400342",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Store Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8174309",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Store Manager (WM)",
-      "url": "https://careers.wolt.com/en/jobs/1/8053491",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Store Manager (Wolt Market)",
-      "url": "https://careers.wolt.com/en/jobs/1/8346566",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Strategy & Operations Senior Manager, Growth Partnerships + New Audiences",
-      "url": "https://careers.wolt.com/en/jobs/1/8166941",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/6693568",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/7678955",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate - Fulltime/Student- Ljubljana",
-      "url": "https://careers.wolt.com/en/jobs/1/6693504",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate / Kundenservice (m/w/d) in Teilzeit (Englisch C1 und Deutsch C1)",
-      "url": "https://careers.wolt.com/en/jobs/1/6694018",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate / Kundenservice (m/w/d) in Vollzeit (Englisch C1 und Deutsch C1)",
-      "url": "https://careers.wolt.com/en/jobs/1/6693683",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate (Part-time)",
-      "url": "https://careers.wolt.com/en/jobs/1/7367106",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate (Part-Time)",
-      "url": "https://careers.wolt.com/en/jobs/1/6999015",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Associate (Part -Time Remote)",
-      "url": "https://careers.wolt.com/en/jobs/1/6693496",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support Manager (Shared Service Center)",
-      "url": "https://careers.wolt.com/en/jobs/1/8087724",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Support team Lead",
-      "url": "https://careers.wolt.com/en/jobs/1/8359188",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Tax Technology Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8419388",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Tax Technology Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8419385",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Team lead, People Services",
-      "url": "https://careers.wolt.com/en/jobs/1/8331625",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Training Team Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8185290",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Trust and Safety Associate",
-      "url": "https://careers.wolt.com/en/jobs/1/8173457",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Workplace Coordinator",
-      "url": "https://careers.wolt.com/en/jobs/1/8230253",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Workplace Manager",
-      "url": "https://careers.wolt.com/en/jobs/1/8233003",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Workplace Manager, Albania",
-      "url": "https://careers.wolt.com/en/jobs/1/8265361",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "Workplace Manager, Czechia",
-      "url": "https://careers.wolt.com/en/jobs/1/8261826",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "אחראי/ת משמרת אשדוד (Shift Supervisor, Ashdod)",
-      "url": "https://careers.wolt.com/en/jobs/1/7443195",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "מלקטים - וולט מרקט - כפר סבא",
-      "url": "https://careers.wolt.com/en/jobs/1/6739407",
-      "location": "",
-      "company": "Wolt",
-      "country": "FI",
-      "tier": "scale"
-    },
-    {
-      "title": "מלקטים- וולט מרקט- רחובות",
-      "url": "https://careers.wolt.com/en/jobs/1/6739378",
+      "url": "https://careers.wolt.com/en/jobs/5/8467448",
       "location": "",
       "company": "Wolt",
       "country": "FI",
@@ -6692,6 +6724,14 @@
       "tier": "growth"
     },
     {
+      "title": "AI & Business Insight Consultant",
+      "url": "https://careers.futurice.com/jobs/8892459-ai-business-insight-consultant",
+      "location": "",
+      "company": "Futurice",
+      "country": "FI",
+      "tier": "growth"
+    },
+    {
       "title": "Staffing Lead",
       "url": "https://careers.futurice.com/jobs/8858049-staffing-lead",
       "location": "",
@@ -6804,6 +6844,14 @@
       "tier": "growth"
     },
     {
+      "title": "Office Manager",
+      "url": "https://iqm.teamtailor.com/jobs/8887851-office-manager",
+      "location": "",
+      "company": "IQM Quantum",
+      "country": "FI",
+      "tier": "growth"
+    },
+    {
       "title": "Sales Operations Specialist",
       "url": "https://iqm.teamtailor.com/jobs/8848808-sales-operations-specialist",
       "location": "",
@@ -6844,15 +6892,7 @@
       "tier": "growth"
     },
     {
-      "title": "Senior Product Manager, HPC",
-      "url": "https://iqm.teamtailor.com/jobs/8743547-senior-product-manager-hpc",
-      "location": "",
-      "company": "IQM Quantum",
-      "country": "FI",
-      "tier": "growth"
-    },
-    {
-      "title": "Show 8 more",
+      "title": "Show 9 more",
       "url": "https://iqm.teamtailor.com/jobs/show_more?page=2",
       "location": "",
       "company": "IQM Quantum",
@@ -7068,14 +7108,6 @@
       "tier": "growth"
     },
     {
-      "title": "Freelance Content & Social Media Specialist (Slovakia)",
-      "url": "https://careers.swappie.com/jobs/8852588-freelance-content-social-media-specialist-slovakia",
-      "location": "",
-      "company": "Swappie",
-      "country": "FI",
-      "tier": "growth"
-    },
-    {
       "title": "Business Development Manager – Portugal",
       "url": "https://capaloai.teamtailor.com/jobs/8776628-business-development-manager-portugal",
       "location": "",
@@ -7284,14 +7316,6 @@
       "tier": "early"
     },
     {
-      "title": "Senior Financial Accountant",
-      "url": "https://supermetrics.com/careers/jobs/4990731101",
-      "location": "",
-      "company": "Supermetrics",
-      "country": "FI",
-      "tier": "early"
-    },
-    {
       "title": "Staff Site Reliability Engineer",
       "url": "https://supermetrics.com/careers/jobs/5009987101",
       "location": "",
@@ -7367,14 +7391,6 @@
       "title": "Senior Manager, Compliance Monitoring and Analytics (R-20102)",
       "url": "https://jobs.lever.co/dnb/e7da1900-02aa-40f9-8d75-a646eb7628b7",
       "location": "FLORHAM PARK - NEW JERSEY - UNITED STATES",
-      "company": "DNB",
-      "country": "NO",
-      "tier": "scale"
-    },
-    {
-      "title": "Content Marketing Associate (R-20325)",
-      "url": "https://jobs.lever.co/dnb/40c882db-2ebd-4ad5-8447-1aeeebae8a5c",
-      "location": "JACKSONVILLE - FLORIDA - UNITED STATES",
       "company": "DNB",
       "country": "NO",
       "tier": "scale"
@@ -7972,7 +7988,15 @@
       "tier": "growth"
     },
     {
-      "title": "Senior Decision Scientist - Operations (m/f/x)",
+      "title": "AI Analytics Engineer (m/f/x)",
+      "url": "https://jobs.lever.co/finn/4331d901-4d33-487c-ac94-53a3b63c21b7",
+      "location": "GERMANY",
+      "company": "Finn.no",
+      "country": "NO",
+      "tier": "growth"
+    },
+    {
+      "title": "Senior Decision Scientist (m/f/x)",
       "url": "https://jobs.lever.co/finn/e79dcd50-2487-4b40-a169-b80dc81ee2e8",
       "location": "GERMANY",
       "company": "Finn.no",
@@ -8060,6 +8084,14 @@
       "tier": "growth"
     },
     {
+      "title": "Vi søker en Teamleder til Tech i Oslo",
+      "url": "https://careers-no.itera.com/jobs/8892967-vi-soker-en-teamleder-til-tech-i-oslo",
+      "location": "",
+      "company": "Itera",
+      "country": "NO",
+      "tier": "growth"
+    },
+    {
       "title": "Vil du forme Data & AI-satsingen vår som Data Engineer?",
       "url": "https://careers-no.itera.com/jobs/8666939-vil-du-forme-data-ai-satsingen-var-som-data-engineer",
       "location": "",
@@ -8104,6 +8136,14 @@
       "url": "https://careers-no.itera.com/jobs/7410672-senior-tech-lead-plattformutvikling-platform-engineering",
       "location": "",
       "company": "Itera",
+      "country": "NO",
+      "tier": "growth"
+    },
+    {
+      "title": "Inhoppsvikarie sökes till Aftonbladet - radio och video",
+      "url": "https://schibsted.teamtailor.com/sv/jobs/8895747-inhoppsvikarie-sokes-till-aftonbladet-radio-och-video",
+      "location": "",
+      "company": "Schibsted Norway",
       "country": "NO",
       "tier": "growth"
     },
@@ -8254,14 +8294,6 @@
     {
       "title": "Web Analytics Implementation Lead",
       "url": "https://schibsted.teamtailor.com/jobs/8758909-web-analytics-implementation-lead",
-      "location": "",
-      "company": "Schibsted Norway",
-      "country": "NO",
-      "tier": "growth"
-    },
-    {
-      "title": "Stavanger Aftenblad ønsker sommervikarer",
-      "url": "https://schibsted.teamtailor.com/no/jobs/8708121-stavanger-aftenblad-onsker-sommervikarer",
       "location": "",
       "company": "Schibsted Norway",
       "country": "NO",
@@ -8532,8 +8564,8 @@
       "tier": "growth"
     },
     {
-      "title": "Procurement Manager",
-      "url": "https://jobs.lunar.app/jobs/8686711-procurement-manager",
+      "title": "Senior Regulatory Reporting Specialist",
+      "url": "https://jobs.lunar.app/jobs/8671971-senior-regulatory-reporting-specialist",
       "location": "",
       "company": "Lunar Way",
       "country": "DK",
@@ -8814,6 +8846,14 @@
     {
       "title": "Staff Security Engineer",
       "url": "https://jobs.lever.co/veo/7c08cdb1-8e64-4931-8de9-32357b2e64d0",
+      "location": "COPENHAGEN OFFICE",
+      "company": "Veo",
+      "country": "DK",
+      "tier": "growth"
+    },
+    {
+      "title": "Social Media Manager",
+      "url": "https://jobs.lever.co/veo/360ee077-8271-41fc-927c-8124a82f7753",
       "location": "COPENHAGEN OFFICE",
       "company": "Veo",
       "country": "DK",
@@ -9196,6 +9236,51 @@
       "tier": "early"
     },
     {
+      "title": "Senior Software Engineer",
+      "url": "https://easyapply.jobs/r/hLxyrnh27OPM2h4ZtyVz",
+      "location": "Stockholm",
+      "company": "Tele2 Sverige Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Embedded Software Integration Engineer",
+      "url": "https://recruit.agile.nu/apply/jp-ccbfcc94695f6da6?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Software Engineer – AWS och TypeScript",
+      "url": "https://recruit.agile.nu/apply/jp-b614f62e3ae6b3c1?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Go-utvecklare",
+      "url": "https://ledigajobb.futuriapeople.se/jobs/7986776-go-utvecklare/applications/new?promotion=2346074-arbetsformedlingen",
+      "location": "Göteborg",
+      "company": "Futuria People AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Software Engineer (Springboot, Kubernetes, REST API) - Wcar",
+      "url": "https://www.nordjobs.se/jobs/12309?utm_source=platsbanken",
+      "location": "Göteborg",
+      "company": "markley Konsult AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Software Quality Assurance Engineer",
       "url": "https://www.aplitrak.com/?adid=Zi5nb3JhbnNzb24uMzE4NzIuMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
       "location": "Jönköping",
@@ -9245,15 +9330,6 @@
       "url": "https://needo.se/lediga-jobb/3369-senior-software-engineer-to-yabie/?pnty_src=platsbanken",
       "location": "Stockholm",
       "company": "Needo Recruitment Sthlm AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Embedded Software Integration Engineer",
-      "url": "https://recruit.agile.nu/apply/jp-b70327bd46e2daa0?source=platsbanken",
-      "location": "Göteborg",
-      "company": "Agile Resources AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -9412,26 +9488,440 @@
       "source": "jobtech"
     },
     {
-      "title": "Senior Software Engineer AI, Novacura",
-      "url": "https://job.novacura.com/jobs/8781770-senior-software-engineer-ai-novacura/applications/new?promotion=2334290-arbetsformedlingen",
+      "title": "Cloud- & Platform Engineer",
+      "url": "https://kneg.metabytes.se/jobs/8898461-cloud-platform-engineer/applications/new?promotion=2347283-arbetsformedlingen",
+      "location": "Laholm",
+      "company": "Meta Bytes AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Är du Trafikverkets nya seniora systemutvecklare?",
+      "url": "https://trv.heroma.se/prod/TRVpp01/ExternWebbV2/LedigaJobb/EW2PageAnnons.aspx?arenderef=8459641945915724388",
+      "location": "Borlänge",
+      "company": "Trafikverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Full Stack Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861941",
+      "location": "Stockholm",
+      "company": "Massive Dynamic Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Framtidens IT-möjligheter – anmäl ditt intresse",
+      "url": "https://www.academicwork.se/lediga-jobb/p/platsbanken/6RXJWS",
       "location": "Göteborg",
-      "company": "Novacura AB",
+      "company": "Academic Work Sweden AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Erfaren mjukvaruutvecklare till Polyamp",
-      "url": "https://apply.recman.page/job_post.php?id=495489&apply_only&sub_id=985&path=ams",
-      "location": "Sollentuna",
-      "company": "Professionals Nord Linköping AB",
+      "title": "IT-systemingenjör inom maritim IT-infrastruktur",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861839",
+      "location": "Lund",
+      "company": "NDP IT AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Senior Software Engineer  IBM i, RPG & Application Integration",
-      "url": "https://veritaz.se/jobs/senior-software-engineer-ibm-i-rpg-application-integration-1876",
+      "title": "Solution Knowledge Specialist - Analytics Solutions, Lund",
+      "url": "https://www.aplitrak.com/?adid=bHVkdmlnLmZvcnNzbWFuLjU0MjQyLjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20",
+      "location": "Lund",
+      "company": "Axis Communications Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backendutvecklare inom Python & Linux",
+      "url": "https://www.aplitrak.com/?adid=bS5rb2xtYmVyZ2VyLjgyMzg4LjEzNzY1QHNhYWIuYXBsaXRyYWsuY29t",
+      "location": "Göteborg",
+      "company": "Combitech Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Produktutvecklare IT med inriktning Systemutveckling",
+      "url": "https://trv.heroma.se/prod/TRVpp01/ExternWebbV2/LedigaJobb/EW2PageAnnons.aspx?arenderef=8500250025937594548",
+      "location": "Borlänge",
+      "company": "Trafikverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "AI Product Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861389",
+      "location": "Sundsvall",
+      "company": "Fostira Webb & Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Principal Developer - Baseband SW UL L1",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44636576",
+      "location": "Stockholm",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Global Customer Support Engineer",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44636524",
+      "location": "Göteborg",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Baseband System Developer",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44636494",
+      "location": "Stockholm",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Javautvecklare  microservices (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/09/javautvecklare-microservices-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backendutvecklare",
+      "url": "https://e-halsomyndigheten.varbi.com/se/what:job/jobID:1003287/type:job/where:125/apply:1",
+      "location": "Kalmar",
+      "company": "E-Hälsomyndigheten",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backendutvecklare",
+      "url": "https://e-halsomyndigheten.varbi.com/se/what:job/jobID:993893/type:job/where:125/apply:1",
+      "location": "Stockholm",
+      "company": "E-Hälsomyndigheten",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "HR Tech Analyst to Alleima",
+      "url": "https://www.alleima.com/se/karriar/lediga-tjanster/",
+      "location": "Sandviken",
+      "company": "Alleima AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior HR Tech Analyst to Alleima",
+      "url": "https://www.alleima.com/se/karriar/lediga-tjanster/",
+      "location": "Sandviken",
+      "company": "Alleima AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backendutvecklare i C# och .NET",
+      "url": "https://pnty-apply.ponty-system.se/friday?id=5578&pnty_src=platsbanken",
+      "location": "Linköping",
+      "company": "Friday Väst AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "HR Tech Integration Specialist to Alleima",
+      "url": "https://www.alleima.com/se/karriar/lediga-tjanster/",
+      "location": "Sandviken",
+      "company": "Alleima AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemutvecklare inom Advanced Programs",
+      "url": "https://www.aplitrak.com/?adid=ci5zZWxpbi45Mzk1OC4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Linköping",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior mjukvaruutvecklare till globalt bolag i Västerås!",
+      "url": "https://jobb.a-hub.se/jobs/8890263-senior-mjukvaruutvecklare-till-globalt-bolag-i-vasteras/applications/new?promotion=2346820-arbetsformedlingen",
+      "location": "Västerås",
+      "company": "A Hub AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemutvecklare .Net",
+      "url": "https://career.deploja.se/jobs/8896706-systemutvecklare-net/applications/new?promotion=2346819-arbetsformedlingen",
+      "location": "Solna",
+      "company": "Deploja AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Mjukvaruingenjör till Secure Routing & Cybersecurity Services",
+      "url": "https://www.aplitrak.com/?adid=ci5qYWFzLjA4NDcyLjEzNzY1QHNhYWIuYXBsaXRyYWsuY29t",
+      "location": "Linköping",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Utvecklare inom arkiv- och informationshantering",
+      "url": "https://recruit.visma.com/spa/public/apply?guidAssignment=ba9217e1-9d0b-4f42-b9f0-24fd3ac89d5e&publishCode=PB&TK=bf0404c8-6126-4128-8731-de97d4c57830",
+      "location": "Lund",
+      "company": "REGION SKÅNE",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior/Lead Quantitative Risk Analyst, Wholesale Model Validation - IRB",
+      "url": "https://careers.nordea.com/job-invite/4069/",
+      "location": "Stockholm",
+      "company": "Nordea Bank Abp, filial i Sverige",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Cloud Infrastructure Engineer",
+      "url": "https://career.hayppgroup.com/jobs/8659675-cloud-infrastructure-engineer",
+      "location": "Stockholm",
+      "company": "Snusbolaget Norden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Observability-specialist",
+      "url": "https://jobs.avaron.se/jobs/8895635-senior-observability-specialist/applications/new?promotion=2346542-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Avaron AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "\tSenior AI Developer inom generativ AI och AI-plattformsutveckling",
+      "url": "https://maxitech-se.intelliplan.net/jobb/1239/ansokningssida",
+      "location": "Stockholm",
+      "company": "Maxitech AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "SEO-specialist med inriktning på e-handel till Searchminds",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859446",
+      "location": "Kalmar",
+      "company": "Searchminds Group AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemutvecklare inom e-arkiv",
+      "url": "https://recruit.agile.nu/apply/jp-b3fdbd4381121011?source=platsbanken",
+      "location": "Lund",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Observability Expert – Monitoring & Integration Reliability",
+      "url": "https://veritaz.se/jobs/observability-expert-monitoring-integration-reliability-1956?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Computer Vision Engineer – Edge AI",
+      "url": "https://recruit.agile.nu/apply/jp-e3013c27a9c8d9d7?source=platsbanken",
+      "location": "Lund",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Junior Electrical Design & Documentation Engineer",
+      "url": "https://recruit.agile.nu/apply/jp-7aa79644ddec98db?source=platsbanken",
+      "location": "Västerås",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Microsoft Defender Engineer",
+      "url": "https://recruit.agile.nu/apply/jp-9654282226bbf3f0?source=platsbanken",
+      "location": "Solna",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Backend Developer – Java, Spring Boot och Kubernetes",
+      "url": "https://recruit.agile.nu/apply/jp-b9e1f238aed69165?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Configuration Engineer",
+      "url": "https://recruit.agile.nu/apply/jp-d782a62680910dd8?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Supplier Management Analyst",
+      "url": "https://recruit.agile.nu/apply/jp-f97947c7ec7e29cb?source=platsbanken",
+      "location": "Lund",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Connectivity Systems Engineer",
+      "url": "https://recruit.agile.nu/apply/jp-a4b8e2b956fd347a?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "API Management-specialist inom integration och AI",
+      "url": "https://maxitech-se.intelliplan.net/jobb/1224/ansokningssida",
+      "location": "Stockholm",
+      "company": "Maxitech AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "SQL BI/DW Developer – Data Warehouse, ETL & Dimensional Modelling",
+      "url": "https://veritaz.se/jobs/sql-bidw-developer-data-warehouse-etl-dimensional-modelling-1955?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemadministratör",
+      "url": "https://multimind.zerolime.se/ams/?a5b4eb8d-c127-4d92-873d-bd506caf5181",
+      "location": "Stockholm",
+      "company": "MultiMind Holding AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Embeddedutvecklare inom säker kommunikation",
+      "url": "https://pnty-apply.ponty-system.se/friday?id=5577&pnty_src=platsbanken",
+      "location": "Linköping",
+      "company": "Friday Väst AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Software Developer inom Robotics, AI & Computer Vision till Västerås!",
+      "url": "https://jobb.framtiden.com/jobs/Careers/35955000203116390",
+      "location": "Västerås",
+      "company": "Framtiden i Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Utvecklare inom elektromagnetiska beräkningar",
+      "url": "https://www.aplitrak.com/?adid=ci5zZWxpbi4yNjMwMC4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Linköping",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Mechanical developer engineer till ledande gasturbintillverkare i Finspång",
+      "url": "https://jobb.skill.se/jobs/8893168-mechanical-developer-engineer-till-ledande-gasturbintillverkare-i-finspang/applications/new?promotion=2346109-arbetsformedlingen",
+      "location": "Finspång",
+      "company": "Skill Kompetenspartner AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Pega utvecklare till Arbetsförmedlingen",
+      "url": "https://arbetsformedlingen.varbi.com/se/what:job/jobID:1000849/type:job/where:125/apply:1",
+      "location": "Solna",
+      "company": "Arbetsförmedlingen",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Yrkeslärare och programutvecklare till Industritekniska programmet",
+      "url": "https://karlstad.varbi.com/se/what:job/jobID:1002817/type:job/where:125/apply:1",
+      "location": "Karlstad",
+      "company": "Karlstads kommun",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Customer Support till vår kund i Stockholm",
+      "url": "https://career.hero.se/jobs/8892916-customer-support-till-var-kund-i-stockholm/applications/new?promotion=2345943-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Hero AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Software Developer – AWS Serverless & TypeScript",
+      "url": "https://veritaz.se/jobs/software-developer-aws-serverless-typescript-1952?utm_source=arbetsformedlingen",
       "location": "Göteborg",
       "company": "Veritaz AB",
       "country": "SE",
@@ -9439,28 +9929,55 @@
       "source": "jobtech"
     },
     {
-      "title": "Embedded Software Engineer",
-      "url": "https://career.knightecgroup.com/jobs/8843582-embedded-software-engineer/applications/new?promotion=2333485-arbetsformedlingen",
-      "location": "Umeå",
-      "company": "Knightec Group Software and Cloud AB",
+      "title": "Systemvetare till Trafikverkets utvecklarportal",
+      "url": "https://trv.heroma.se/prod/TRVpp01/ExternWebbV2/LedigaJobb/EW2PageAnnons.aspx?arenderef=8481241895930030177",
+      "location": "Borlänge",
+      "company": "Trafikverket",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Senior Software Engineer – IBM i, RPG & Application Integration",
-      "url": "https://veritaz.se/jobs/senior-software-engineer-ibm-i-rpg-application-integration-1876?utm_source=arbetsformedlingen",
-      "location": "Göteborg",
+      "title": "Python Developer – Digital Twins & Process Analytics",
+      "url": "https://veritaz.se/jobs/python-developer-digital-twins-process-analytics-1951?utm_source=arbetsformedlingen",
+      "location": "Sundsvall",
       "company": "Veritaz AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Automotive Software Engineer - AUTOSAR BSW",
-      "url": "https://avl-list-gmbh.contactrh.com/jobs/9669/44623004",
+      "title": "Systemsäkerhetsingenjör | Saab Surveillance",
+      "url": "https://www.aplitrak.com/?adid=bC5qb2hhbnNzb24uNTUwODMuMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
+      "location": "Halmstad",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Java Developer GBAD C2",
+      "url": "https://www.aplitrak.com/?adid=ai50dWxsYm9yZy44OTg4My4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
       "location": "Göteborg",
-      "company": "AVL MTC Motortestcenter AB",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemutvecklare",
+      "url": "https://jobbify.se/job/systemutvecklare-uppsala/",
+      "location": "Uppsala",
+      "company": "Hirely AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Mjukvaruutvecklare",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857130",
+      "location": "Luleå",
+      "company": "NDP IT AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -9817,487 +10334,19 @@
       "source": "jobtech"
     },
     {
-      "title": "Platform Engineer  Databricks och Power BI i Azure (Stockholm)",
-      "url": "https://sorosconsulting.se/2026/12/14/platform-engineer-databricks-powerbi-stockholm/",
-      "location": "Stockholm",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "AI-konsult  bildanalys, datorseende och prognoser (Umeå)",
-      "url": "https://sorosconsulting.se/2026/12/14/ai-konsult-bildanalys-prognoser-umea/",
-      "location": "Umeå",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "AI-specialist  maskininlärning och generativ AI (Umeå)",
-      "url": "https://sorosconsulting.se/2026/12/14/ai-specialist-generell-ai-umea/",
-      "location": "Umeå",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Stibo STEP-utvecklare / Technical Lead  MDM (Stockholm)",
-      "url": "https://sorosconsulting.se/2026/12/14/senior-stibo-step-technical-lead-stockholm/",
-      "location": "Stockholm",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Teknisk AI-konsult",
-      "url": "https://go.talentech.io/kU9gF?utm_source=jobtip",
-      "location": "Örnsköldsvik",
-      "company": "CoreIT AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior MDM Developer – Technical Lead, Product Master Data Platform",
-      "url": "https://veritaz.se/jobs/senior-mdm-developer-technical-lead-product-master-data-platform-1927?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare med ledarskapsförmåga",
-      "url": "https://recruit.visma.com/spa/public/apply?guidAssignment=a7bd3964-fa5d-4e7e-bf30-d887a4a07e5c&publishCode=PB&TK=b37327f8-bb0d-4bb5-9a3d-302f4e6d7d67",
-      "location": "Stockholm",
-      "company": "Försvarets Radioanstalt",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "ServiceNow Developer – Strategic Portfolio Management",
-      "url": "https://veritaz.se/jobs/servicenow-developer-strategic-portfolio-management-1937?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Github Platform Engineer",
-      "url": "https://www.aplitrak.com/?adid=dC55ZGVmam9yZC4wNDM3MS4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
-      "location": "Solna",
-      "company": "SAAB Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Lösningsorienterad systemutvecklare till innovativ fordonsbransch",
-      "url": "https://jobnet.se/systemutvecklare-programmerare-fragus-group-molndal",
-      "location": "Mölndal",
-      "company": "Jobnet AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Android-utvecklare  AOSP, C++ och Embedded Linux (Stockholm)",
-      "url": "https://sorosconsulting.se/2026/12/14/senior-android-utvecklare-aosp-stockholm/",
-      "location": "Stockholm",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Programmerare för en testbädd för autonoma uppkopplade fordon",
-      "url": "https://kth.varbi.com/se/what:job/jobID:1001622/type:job/where:125/apply:1",
-      "location": "Stockholm",
-      "company": "Kungliga Tekniska Högskolan",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "url": "https://careers.ingroupe.com/en-GB/jobs/7465468-senior-backend-engineer/applications/new?promotion=2342680-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Technology Nexus Secured Business Solutions AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemingenjör automation  mjukvara för marina farkoster (Lund)",
-      "url": "https://sorosconsulting.se/2026/12/14/systemingenjor-automation-mjukvara-lund/",
-      "location": "Lund",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "CNC Operatör Programmerare",
-      "url": "https://ateknik-1748269654.teamtailor.com/jobs/8879431-cnc-operator-programmerare/applications/new?promotion=2342649-arbetsformedlingen",
-      "location": "Trollhättan",
-      "company": "A Teknik i Robertsfors AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "ServiceNow utvecklare till Statens servicecenter",
-      "url": "https://web103.reachmee.com/ext/I005/1008/main?site=6&validator=33f479194eff40738ee0555b85976a36&lang=SE&rmpage=job&rmjob=2910&utm_medium=talentech_publishing&utm_source=jobtip",
-      "location": "Östersund",
-      "company": "Statens Servicecenter",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Driven Testare inom test och testautomation till komplex IT-miljö",
-      "url": "https://vgregion.varbi.com/se/what:job/jobID:995406/type:job/where:125/apply:1",
+      "title": "Data Engineer med Python- och AI/ML-kompetens",
+      "url": "https://careers.qbemanning.se/jobs/8897265-data-engineer-med-python-och-ai-ml-kompetens/applications/new?promotion=2347045-arbetsformedlingen",
       "location": "Göteborg",
-      "company": "VÄSTRA GÖTALANDSREGIONEN",
+      "company": "Quattro Bemanning & Rekrytering AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Mechanical Developer Engineer – Steel Structures & Installation Design",
-      "url": "https://veritaz.se/jobs/mechanical-developer-engineer-steel-structures-installation-design-1934?utm_source=arbetsformedlingen",
-      "location": "Finspång",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare IT-integration",
-      "url": "https://regionkalmar.varbi.com/se/what:job/jobID:998811/type:job/where:125/apply:1",
-      "location": "Kalmar",
-      "company": "REGION KALMAR LÄN",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare sökes – Tillsvidareanställning med fast månadslön",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31848951",
-      "location": "Gävle",
-      "company": "Zevk Döner AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Cloud Security Engineer  GCP och Azure (Stockholm)",
-      "url": "https://sorosconsulting.se/2026/12/14/senior-cloud-security-engineer-stockholm/",
-      "location": "Stockholm",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare till Team Väg- och trafikdata",
-      "url": "https://trv.heroma.se/prod/TRVpp01/ExternWebbV2/LedigaJobb/EW2PageAnnons.aspx?arenderef=8487289745925644258",
-      "location": "Borlänge",
-      "company": "Trafikverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Vehicle Function Owner (VFO)",
-      "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=29332&company=volkswagenP20&st=599B4E01B17B107B3FF6389112BE84FBA7D7C7D3",
-      "location": "Södertälje",
-      "company": "Scania CV Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Verification Technical Lead",
-      "url": "https://career55.sapsf.eu/sfcareer/jobreqcareerpvt?jobId=37649&company=volvoinfor&st=C4411F537DBF22F29C06A2CD057F78C36F6FF496",
-      "location": "Göteborg",
-      "company": "Volvo Business Services Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Systemutvecklare Java",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:999040/type:job/where:125/apply:1",
-      "location": "Umeå",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Systemutvecklare Java",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:991372/type:job/where:125/apply:1",
-      "location": "Västerås",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Plattformsspecialist Kafka",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:990564/type:job/where:125/apply:1",
-      "location": "Sundbyberg",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Plattformutvecklare övervakning och cybersäkerhet",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:987874/type:job/where:125/apply:1",
-      "location": "Sundbyberg",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Systemutvecklare",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:990761/type:job/where:125/apply:1",
-      "location": "Sundbyberg",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Android Engineer – AI-Assisted Development & Engineering Enablement",
-      "url": "https://veritaz.se/jobs/android-engineer-ai-assisted-development-engineering-enablement-1928?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior iOS Engineer – Video Streaming & Playback",
-      "url": "https://veritaz.se/jobs/senior-ios-engineer-video-streaming-playback-1929?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Embedded Software Developer ",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166675994-embedded-software-developer-?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Göteborg",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "CI/CD Engineer till AFRY",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166667120-ci-cd-engineer-till-afry?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Göteborg",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Mjukvaruutvecklare inbyggda system",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166637738-mjukvaruutvecklare-inbyggda-system?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Örebro",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Embeddedutvecklare",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166476251-embeddedutvecklare?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Västerås",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Elektronikutvecklare",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166475800-elektronikutvecklare?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Västerås",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Mjukvaruutvecklare inom AI",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166477529-mjukvaruutvecklare-inom-ai?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Solna",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Embeddedutvecklare",
-      "url": "https://jobs.smartrecruiters.com/AFRY/744000166473930-senior-embeddedutvecklare?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
-      "location": "Solna",
-      "company": "AFRY AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Mjukvaruutvecklare Inbyggda System ",
-      "url": "https://www.aplitrak.com/?adid=VE1ITVMuNTY1MDEuMTM3NjVAdG95b3RhbWhlbWVhLmFwbGl0cmFrLmNvbQ",
-      "location": "Mjölby",
-      "company": "Toyota Material Handling Europe AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Embedded Firmware Developer – VHDL/C++ - Göteborg",
-      "url": "https://jobsemea.syntronic.com/jobs/8879586-embedded-firmware-developer-vhdl-c-goteborg/applications/new?promotion=2341807-arbetsformedlingen",
-      "location": "Göteborg",
-      "company": "Syntronic Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:999530/type:job/where:125/apply:1",
-      "location": "Gotland",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systems Engineer DevOps  Kubernetes och CI/CD (Huskvarna)",
-      "url": "https://sorosconsulting.se/2026/12/14/systems-engineer-devops-huskvarna/",
-      "location": "Jönköping",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Fullstack Developer & Tech Lead till RiseRank",
-      "url": "https://riserank.teamtailor.com/jobs/8879369-senior-fullstack-developer-tech-lead-till-riserank/applications/new?promotion=2341767-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "RiseRank AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Salesforce Developer Consultant",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847163",
-      "location": "Ale",
-      "company": "Primendro AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "AI Solution Engineer",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847188",
-      "location": "Göteborg",
-      "company": "EPAM Systems (Nordic) AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Full Stack Developer",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847155",
-      "location": "Göteborg",
-      "company": "EPAM Systems (Nordic) AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Trainee Javautvecklare",
-      "url": "https://skatteverket.varbi.com/se/what:job/jobID:988722/type:job/where:125/apply:1",
-      "location": "Sundbyberg",
-      "company": "Skatteverket",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare BMX Helix",
-      "url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/systemutvecklare-bmc-helix/",
-      "location": "Göteborg",
-      "company": "Polismyndigheten",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Java-utvecklare inom IT-säkerhet",
-      "url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/java-utvecklare-inom-it-sakerhet-a669.4412026/",
-      "location": "Stockholm",
-      "company": "Polismyndigheten",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Webb- och intranätspecialist med ansvar för Sitevision",
-      "url": "https://recruit.visma.com/spa/public/apply?guidAssignment=ebb2a3f9-a411-41bd-bb2a-9a9352784b09&publishCode=PB&TK=9f1b014d-1ddf-4a42-9413-ad9fa27b9c7f",
-      "location": "Falun",
-      "company": "Falu kommun",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Front End Developer within External Integrations | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/eb8d3979-eee6-4f0a-82d8-1575f6c35647",
-      "location": "Solna",
-      "company": "Skandinaviska Enskilda Banken AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare till myndigheten Svenska ESF-rådet",
-      "url": "https://www.esf.se/om-esf-radet/lediga-tjanster/?rmpage=job&rmjob=411&utm_medium=talentech_publishing&utm_source=jobtip",
-      "location": "Gävle",
-      "company": "Svenska Esf-Rådet",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare med rollen leveransansvarig",
-      "url": "https://pliktverket.varbi.com/se/what:job/jobID:999120/type:job/where:125/apply:1",
-      "location": "Karlstad",
-      "company": "Totalförsvarets plikt- och prövningsverk",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "ILS-ingenjör",
-      "url": "https://www.aplitrak.com/?adid=bC53aWtsdW5kLjUyMzE2LjEzNzY1QHNhYWIuYXBsaXRyYWsuY29t",
-      "location": "Linköping",
-      "company": "SAAB Aktiebolag",
+      "title": "Databricks Specialist till Malmö",
+      "url": "https://careersweden.knowit.se/jobs/8895248-databricks-specialist-till-malmo/applications/new?promotion=2346559-arbetsformedlingen",
+      "location": "Malmö",
+      "company": "Knowit Aktiebolag (publ)",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -10456,19 +10505,10 @@
       "source": "jobtech"
     },
     {
-      "title": "Measurement Engineer – Vehicle Data logs & Testing",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31833488",
-      "location": "Göteborg",
-      "company": "Integro Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Data Engineer  molnbaserad dataplattform (Stockholm)",
-      "url": "https://sorosconsulting.se/2026/12/09/senior-data-engineer-molnbaserad-dataplattform-stockholm/",
-      "location": "Stockholm",
-      "company": "Soros Consulting AB",
+      "title": "Doktor inom Sensorfusion",
+      "url": "https://www.aplitrak.com/?adid=ai5zYW5ncnVkLjc3ODUzLjEzNzY1QHNhYWIuYXBsaXRyYWsuY29t",
+      "location": "Linköping",
+      "company": "SAAB Aktiebolag",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -10586,6 +10626,15 @@
       "url": "https://ericsson-ab.contactrh.com/jobs/9669/44632568",
       "location": "Stockholm",
       "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "AI-specialist  maskininlärning och generativ AI (Umeå)",
+      "url": "https://sorosconsulting.se/2026/12/14/ai-specialist-generell-ai-umea/",
+      "location": "Umeå",
+      "company": "Soros Consulting AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -10762,37 +10811,28 @@
       "source": "jobtech"
     },
     {
-      "title": "IT-Infrastrukturspecialist",
-      "url": "https://web103.reachmee.com/ext/I005/1035/main?site=6&validator=3038fcf1516ea1184a6da70a891f87da&lang=SE&rmpage=job&rmjob=42211&utm_medium=talentech_publishing&utm_source=jobtip",
-      "location": "Göteborg",
-      "company": "Göteborgs Universitet",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Systemutvecklare inom AI",
-      "url": "https://jobb.agilarbetskraft.se/jobs/8861736-systemutvecklare-inom-ai/applications/new?promotion=2334337-arbetsformedlingen",
-      "location": "Sundsvall",
-      "company": "Agil arbetskraft Sverige GF AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Infrastructure Engineer – AWS, On-Prem & Cloud Infrastructure | Apotea",
-      "url": "https://karriar.apotea.se/jobs/8851267-infrastructure-engineer-aws-on-prem-cloud-infrastructure-apotea/applications/new?promotion=2333484-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Apotea Sverige AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
       "title": "Azure Platform Engineer",
       "url": "https://careers.gi-de.com/job-invite/27931/",
       "location": "Stockholm",
       "company": "Giesecke+Devrient Mobile Security Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Platform Engineer  Databricks och Power BI i Azure (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/14/platform-engineer-databricks-powerbi-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Github Platform Engineer",
+      "url": "https://www.aplitrak.com/?adid=dC55ZGVmam9yZC4wNDM3MS4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Solna",
+      "company": "SAAB Aktiebolag",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -10897,15 +10937,6 @@
       "source": "jobtech"
     },
     {
-      "title": "Platform Engineer – Databricks & Power BI",
-      "url": "https://veritaz.se/jobs/platform-engineer-databricks-power-bi-1909?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
       "title": "Kubernetes Platform Engineer",
       "url": "https://arbetsformedlingen.se/platsbanken/annonser/31836264",
       "location": "Vallentuna",
@@ -10915,10 +10946,37 @@
       "source": "jobtech"
     },
     {
+      "title": "Dataingenjör (DevOps och driftsättning av AI-modeller)",
+      "url": "https://uu.varbi.com/se/what:job/jobID:1001699/type:job/where:125/apply:1",
+      "location": "Uppsala",
+      "company": "Uppsala Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Tech Lead / Tech Architect – Mainframe Modernisering",
+      "url": "https://recruit.agile.nu/apply/jp-2f4c8e49b3315ec1?source=platsbanken",
+      "location": "Stockholm",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "DevOps Engineer",
       "url": "https://www.globallogic.com/careers/senior-zuul-ci-devops-engineer-irc309624/",
       "location": "Göteborg",
       "company": "GlobalLogic Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systems Engineer DevOps  Kubernetes och CI/CD (Huskvarna)",
+      "url": "https://sorosconsulting.se/2026/12/14/systems-engineer-devops-huskvarna/",
+      "location": "Jönköping",
+      "company": "Soros Consulting AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11014,10 +11072,199 @@
       "source": "jobtech"
     },
     {
-      "title": "DevOps Engineer",
-      "url": "https://ats.talentadore.com/apply/devops-engineer/83Nl4r",
+      "title": "Chief Operating Officer - CTC:s forskningskliniker",
+      "url": "https://www.ctc-ab.se/work-with-us/",
+      "location": "Uppsala",
+      "company": "CTC Clinical Trial Consultants AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Operational Excellence Specialist",
+      "url": "https://www.unikresurs.se/lediga-tjanster/8364-operational-excellence-specialist/?pnty_src=platsbanken",
+      "location": "Finspång",
+      "company": "UNIK Resurs i Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Operations Coordinator",
+      "url": "https://ssc.careers.hibob.com/jobs/fb3f1be9-2ded-4ee0-a128-8c6a24e30ff9/apply",
+      "location": "Kiruna",
+      "company": "SSC Space AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Site Manager till Stille",
+      "url": "https://skillsrekrytering.se/jobs/656-site-manager-till-stille/?pnty_src=platsbanken",
+      "location": "Eskilstuna",
+      "company": "We are Skills Mälardalen AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systems Engineer - Service Engineering Sweden",
+      "url": "https://ssc.careers.hibob.com/jobs/0424ee01-1f0a-44b8-8706-2ddf521d92d5/apply",
+      "location": "Kiruna",
+      "company": "SSC Space AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Automation and Digital Support Lead",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Solna-Stockholm-Sweden/Senior-Automation-and-Digital-Support-Lead_R0154249",
+      "location": "Solna",
+      "company": "Hitachi Energy Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "ILS-ingenjör",
+      "url": "https://www.aplitrak.com/?adid=Zi5nb3JhbnNzb24uODEyMDguMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
+      "location": "Jönköping",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Commissioning Engineer for LV (low voltage switchboards)",
+      "url": "https://careers-se.icims.com/jobs/121458/commissioning-engineer-for-lv-%28low-voltage-switchboards%29/job?mode=view",
+      "location": "Solna",
+      "company": "Schneider Electric Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Supplier Development Engineer – Capacity & Risk Assessment",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859835",
+      "location": "Göteborg",
+      "company": "Integro Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Surveyor",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859584",
       "location": "Stockholm",
-      "company": "ELKAB Studios AB",
+      "company": "BTR Personnel services AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Durability & Reliability Feature Leader",
+      "url": "https://recruit.agile.nu/apply/jp-0779f41cd6b1e783?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Testingenjör Mekanisk Provning",
+      "url": "https://www.aplitrak.com/?adid=VE1ITVMuNjgxNDkuMTM3NjVAdG95b3RhbWhlbWVhLmFwbGl0cmFrLmNvbQ",
+      "location": "Mjölby",
+      "company": "Toyota Material Handling Europe AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Postdoctoral researcher in Biology",
+      "url": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13123&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Örebro",
+      "company": "Örebro Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Stability Scientist , Galderma",
+      "url": "https://www.galderma.com/careers",
+      "location": "Uppsala",
+      "company": "Q-Med Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Environmental Engineer",
+      "url": "https://www.baronacareers.com/se/en/jobs/environmental-engineer-barona-teknik-installation-ab",
+      "location": "Luleå",
+      "company": "Barona Teknik & Installation AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Underhållsingenjör",
+      "url": "https://easyapply.jobs/r/2Lxkzj238OM5S25d88rK",
+      "location": "Göteborg",
+      "company": "ISS Facility Services AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "HW Electrical & Electronics Engineer",
+      "url": "https://www.nordjobs.se/jobs/12311?utm_source=platsbanken",
+      "location": "Göteborg",
+      "company": "markley Konsult AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Project Engineer",
+      "url": "https://career.ecodatacenter.tech/jobs/8818230-project-engineer/applications/new?promotion=2345958-arbetsformedlingen",
+      "location": "Borlänge",
+      "company": "ECODC AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "System Design Engineer",
+      "url": "https://www.nordjobs.se/jobs/12310?utm_source=platsbanken",
+      "location": "Göteborg",
+      "company": "markley Konsult AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Digital Architect – Cloud, Data & AI Platforms",
+      "url": "https://veritaz.se/jobs/digital-architect-cloud-data-ai-platforms-1953?utm_source=arbetsformedlingen",
+      "location": "Göteborg",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Quality Assurance Manager - Camurus (Lund)",
+      "url": "https://career.toblor.se/jobs/8892690-senior-quality-assurance-manager-camurus-lund?promotion=2345868-arbetsformedlingen",
+      "location": "Lund",
+      "company": "TOBLOR Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Cloud Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857341",
+      "location": "Göteborg",
+      "company": "Geely Europe Innovation and Collaboration AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11194,6 +11441,15 @@
       "source": "jobtech"
     },
     {
+      "title": "ServiceNow Developer – Strategic Portfolio Management",
+      "url": "https://veritaz.se/jobs/servicenow-developer-strategic-portfolio-management-1937?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Orderadministratör",
       "url": "https://www.unikresurs.se/lediga-tjanster/8358-orderadministrator/?pnty_src=platsbanken",
       "location": "Finspång",
@@ -11221,6 +11477,15 @@
       "source": "jobtech"
     },
     {
+      "title": "Senior Backend Engineer",
+      "url": "https://careers.ingroupe.com/en-GB/jobs/7465468-senior-backend-engineer/applications/new?promotion=2342680-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Technology Nexus Secured Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Technical Project Manager – Electrical Engineering",
       "url": "https://veritaz.se/jobs/technical-project-manager-electrical-engineering-1932?utm_source=arbetsformedlingen",
       "location": "Finspång",
@@ -11242,6 +11507,15 @@
       "title": "Information Security Specialist – ISO/IEC 27002 & Healthcare",
       "url": "https://veritaz.se/jobs/information-security-specialist-isoiec-27002-healthcare-1931?utm_source=arbetsformedlingen",
       "location": "Sundsvall",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Android Engineer – AI-Assisted Development & Engineering Enablement",
+      "url": "https://veritaz.se/jobs/android-engineer-ai-assisted-development-engineering-enablement-1928?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
       "company": "Veritaz AB",
       "country": "SE",
       "tier": "aggregator",
@@ -11275,6 +11549,15 @@
       "source": "jobtech"
     },
     {
+      "title": "Mjukvaruutvecklare Inbyggda System ",
+      "url": "https://www.aplitrak.com/?adid=VE1ITVMuNTY1MDEuMTM3NjVAdG95b3RhbWhlbWVhLmFwbGl0cmFrLmNvbQ",
+      "location": "Mjölby",
+      "company": "Toyota Material Handling Europe AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Delivery Experience Manager @CDON: Shape the Future of E-commerce Delivery",
       "url": "https://careers.cdon.com/jobs/8873443-delivery-experience-manager-cdon-shape-the-future-of-e-commerce-delivery/applications/new?promotion=2341847-arbetsformedlingen",
       "location": "Stockholm",
@@ -11284,10 +11567,28 @@
       "source": "jobtech"
     },
     {
+      "title": "AI Solution Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847188",
+      "location": "Göteborg",
+      "company": "EPAM Systems (Nordic) AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Geologists",
       "url": "https://boliden.wd3.myworkdayjobs.com/BolidenJobs/job/Boliden-Office/Geologist_JOB_015929",
       "location": "Skellefteå",
       "company": "Boliden Mineral AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Full Stack Developer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847155",
+      "location": "Göteborg",
+      "company": "EPAM Systems (Nordic) AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11321,7 +11622,7 @@
     },
     {
       "title": "Supply Chain Manager",
-      "url": "https://easyapply.jobs/r/kLulTjk27Nqdak1gfKQw",
+      "url": "https://easyapply.jobs/r/eLulTke27OLque4tqi2w",
       "location": "Hultsfred",
       "company": "IKEA Industry Hultsfred AB",
       "country": "SE",
@@ -11500,253 +11801,28 @@
       "source": "jobtech"
     },
     {
-      "title": "Account Coordinator",
-      "url": "https://thulegroup.varbi.com/en/what:job/jobID:1000928/type:job/where:125/apply:1",
-      "location": "Gnosjö",
-      "company": "Thule Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Head of Equipment needed!",
-      "url": "https://perido.se/job/head-of-equipment-needed/",
-      "location": "Eskilstuna",
-      "company": "Perido AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Bridge Estimator / Financial Controller",
-      "url": "http://www.hochtief.se",
-      "location": "Trosa",
-      "company": "HOCHTIEF Infrastructure GmbH Tyskland Sverige     Filial",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Operatör ytbehandling",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840761",
-      "location": "Arboga",
-      "company": "YTS AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Accountant",
-      "url": "https://thulegroup.varbi.com/en/what:job/jobID:1000916/type:job/where:125/apply:1",
-      "location": "Gnosjö",
-      "company": "Thule Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Postdoctoral researcher in Hydrogeochemistry and Geochemical Modelling",
-      "url": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13110&utm_medium=talentech_publishing&utm_source=jobtip",
-      "location": "Örebro",
-      "company": "Örebro Universitet",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Från analys till verklighet - bli LSA-ingenjör på Saab",
-      "url": "https://www.aplitrak.com/?adid=bi5zdGVuYmVyZy42Mjg1NC4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
-      "location": "Karlstad",
-      "company": "SAAB Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Kubernetes Specialist - Networking & GitOps, Lund ",
-      "url": "https://www.aplitrak.com/?adid=eWx2YS5zdGFnbGVyLjQzNDEzLjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20",
-      "location": "Lund",
-      "company": "Axis Communications Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Site Administratör Nynäshamn",
-      "url": "https://bilfinger-se.contactrh.com/jobs/9669/44627447",
-      "location": "Nynäshamn",
-      "company": "Bilfinger Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Ground Safety Engineer",
-      "url": "https://ssc.careers.hibob.com/jobs/3777c7bc-c191-4f62-81ee-255fea021bc1/apply",
-      "location": "Kiruna",
-      "company": "SSC Space AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Lager- och underhållskoordinator till Björkdalsgruvan",
-      "url": "https://bjorkdalsgruvan.varbi.com/se/what:job/jobID:1000814/type:job/where:125/apply:1",
-      "location": "Skellefteå",
-      "company": "Björkdalsgruvan Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Engineer – Functional Safety and Instrumentation",
-      "url": "https://veritaz.se/jobs/engineer-functional-safety-and-instrumentation-1884?utm_source=arbetsformedlingen",
-      "location": "Finspång",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Manager of Root Cause Analysis",
-      "url": "https://ars2.equest.com/?response_id=20204d5217dc5c017afe8e494724ea00",
-      "location": "Finspång",
-      "company": "Omterra AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Receptionist till Academic Work, Malmö",
-      "url": "https://www.academicwork.se/lediga-jobb/p/platsbanken/CFVCBZ",
-      "location": "Malmö",
-      "company": "Academic Work Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Mechanical Equipment & Piping Engineer",
-      "url": "https://careers.blykalla.com/jobs/7615691-mechanical-equipment-piping-engineer",
+      "title": "Product Security Engineer – SCA & SBOM",
+      "url": "https://recruit.agile.nu/apply/jp-d7ea768bcb7f34ae?source=platsbanken",
       "location": "Stockholm",
-      "company": "Blykalla AB",
+      "company": "Agile Resources AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Authorization & Training Manager inom SAP S/4HANA",
-      "url": "https://www.unikresurs.se/lediga-tjanster/8182-authorization-training-manager-inom-sap-s-4hana/?pnty_src=platsbanken",
-      "location": "Finspång",
-      "company": "UNIK Resurs i Sverige AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Logistics Specialist (Fleet)",
-      "url": "https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=14981&company=nouryonP",
+      "title": "Product Security Engineer – Threat Modeling & Cloud Security",
+      "url": "https://recruit.agile.nu/apply/jp-738540b1eb033578?source=platsbanken",
       "location": "Göteborg",
-      "company": "Nouryon AB",
+      "company": "Agile Resources AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Cloud Engineer",
-      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44626280",
-      "location": "Karlskrona",
-      "company": "Ericsson AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Work Environment Engineer BAS-U - Boden and Lidköping",
-      "url": "https://candidate.masterhelp.se/apply/96d0a1ac-eaf1-4329-ae70-f419130e2701?ps=iim",
-      "location": "Lidköping",
-      "company": "Intensogruppen AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "MC Coordinator - Boden and Lidköping",
-      "url": "https://candidate.masterhelp.se/apply/e430cfd5-e50f-43d0-9a11-c35ee92a2a98?ps=ams",
-      "location": "Lidköping",
-      "company": "Intensogruppen AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Inventory Planner / Supply Chain Specialist",
-      "url": "https://www.swaysourcing.com/jobs/8867197-inventory-planner-supply-chain-specialist/applications/new?promotion=2336891-arbetsformedlingen",
-      "location": "Nyköping",
-      "company": "Sway Sourcing Sweden Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Installation Manager HVAC Piping, Boden and Lidköping",
-      "url": "https://candidate.masterhelp.se/apply/2869e787-ee14-4a91-908f-8a5f8dd2f8e2?ps=ams",
-      "location": "Lidköping",
-      "company": "Intensogruppen AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Reliability Engineer",
-      "url": "https://randstad.se/job-redirect/25c5fa6b-3717-4605-a36d-b885c418423f",
-      "location": "Uppsala",
-      "company": "Randstad AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Associate Project Manager for ABB Motion",
-      "url": "https://careers.abb/sweden/se/job/JR00056014/Associate-Project-Manager-for-ABB-Motion",
-      "location": "Västerås",
-      "company": "ABB AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Infrastructure Engineer",
-      "url": "https://career.stegra.com/jobs/6636528-devops-engineer/88572375-baad-4adc-b473-82fb4e0fa945",
-      "location": "Boden",
-      "company": "Stegra Boden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Resande Servicetekniker",
-      "url": "https://jobs.recruitment.simployer.com/fogmaker/resande-servicetekniker/view-job?q=desc",
-      "location": "Växjö",
-      "company": "Fogmaker International AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Work preparation specialist",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Landskrona-Skane-County-Sweden/Work-prepartion-specalist_R0137362",
-      "location": "Landskrona",
-      "company": "Hitachi Energy Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Head of Supply Chain and Logistics ",
-      "url": "www.stegra.com",
-      "location": "Boden",
-      "company": "Stegra Boden AB",
+      "title": "Product Security Engineer – Application Security & SAST",
+      "url": "https://recruit.agile.nu/apply/jp-00113cae0c4a4c5d?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11756,6 +11832,15 @@
       "url": "https://www.hykmann.com/sv/careers/jobs/20725d7a-ec8c-4a37-a286-1ad3b567f5de",
       "location": "Botkyrka",
       "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Cloud Security Engineer  GCP och Azure (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/14/senior-cloud-security-engineer-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11810,15 +11895,6 @@
       "url": "https://www.gelato.com/careers/jobs?utm_source=Arbetsformedlingen&ashby_jid=b0227f02-4ace-4221-b017-5dc5055a852a",
       "location": "Stockholm",
       "company": "Gelato Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "PQC Security Architect / Engineer – Post-Quantum Cryptography",
-      "url": "https://careers.cyberinstincts.com/jobs/8862170-pqc-security-architect-engineer-post-quantum-cryptography/applications/new?promotion=2334411-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Cyber Instincts AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -11905,15 +11981,6 @@
       "source": "jobtech"
     },
     {
-      "title": "Senior Data Scientist – B2B Decision Analytics & Predictive Modelling",
-      "url": "https://veritaz.se/jobs/senior-data-scientist-b2b-decision-analytics-predictive-modelling-1890?utm_source=arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Veritaz AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
       "title": "Senior Staff Infrastructure Engineer",
       "url": "https://www.truecaller.com/careers/jobs/8467690",
       "location": "Stockholm",
@@ -11936,6 +12003,42 @@
       "url": "https://arbetsformedlingen.se/platsbanken/annonser/31838395",
       "location": "Göteborg",
       "company": "Tata Technologies Nordics AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Process Engineer",
+      "url": "https://careers.voi.com/jobs/8809150-process-engineer/applications/new?promotion=2346859-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Voi Technology AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Support Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859259",
+      "location": "Stockholm",
+      "company": "IDSS, Information Delivery Systems Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "AI & Digital Solutions Engineer to ABB Motors & Generators",
+      "url": "https://careers.abb/global/en/job/JR00053003/AI-Digital-Solutions-Engineer-to-ABB-Motors-Generators",
+      "location": "Västerås",
+      "company": "ABB AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Test Automation Engineer",
+      "url": "https://jobs.smartrecruiters.com/AFRY/744000167393758-test-automation-engineer?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
+      "location": "Solna",
+      "company": "AFRY AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12031,24 +12134,6 @@
       "source": "jobtech"
     },
     {
-      "title": "Linux Build System Engineer, Lund",
-      "url": "https://www.aplitrak.com/?adid=bHVkdmlnLmZvcnNzbWFuLjkxOTc2LjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20",
-      "location": "Lund",
-      "company": "Axis Communications Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "AI Architect till Ictech Göteborg",
-      "url": "https://ictech.teamtailor.com/jobs/8817495-ai-architect-till-ictech-goteborg/applications/new?promotion=2333548-arbetsformedlingen",
-      "location": "Göteborg",
-      "company": "Ictech Göteborg AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
       "title": "Salesforce Architect – Sales Process Design & Integration",
       "url": "https://veritaz.se/jobs/salesforce-architect-sales-process-design-integration-1880?utm_source=arbetsformedlingen",
       "location": "Stockholm",
@@ -12058,10 +12143,55 @@
       "source": "jobtech"
     },
     {
+      "title": "Lösningsorienterad systemutvecklare till innovativ fordonsbransch",
+      "url": "https://jobnet.se/systemutvecklare-programmerare-fragus-group-molndal",
+      "location": "Mölndal",
+      "company": "Jobnet AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Senior Javautvecklare med DevOps-ansvar – Kubernetes och AWS (Göteborg)",
       "url": "https://careers.cyberinstincts.com/jobs/8870869-senior-javautvecklare-med-devops-ansvar-kubernetes-och-aws-goteborg/applications/new?promotion=2342412-arbetsformedlingen",
       "location": "Göteborg",
       "company": "Cyber Instincts AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Mjukvaruutvecklare inom AI",
+      "url": "https://jobs.smartrecruiters.com/AFRY/744000166477529-mjukvaruutvecklare-inom-ai?oga=true&trid=4de896fd-3759-406c-8d07-8a7da8844ce0",
+      "location": "Solna",
+      "company": "AFRY AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Fullstack Developer & Tech Lead till RiseRank",
+      "url": "https://riserank.teamtailor.com/jobs/8879369-senior-fullstack-developer-tech-lead-till-riserank/applications/new?promotion=2341767-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "RiseRank AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Java-utvecklare inom IT-säkerhet",
+      "url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/java-utvecklare-inom-it-sakerhet-a669.4412026/",
+      "location": "Stockholm",
+      "company": "Polismyndigheten",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Front End Developer within External Integrations | SEB, Solna",
+      "url": "https://jobs.eu.lever.co/seb/eb8d3979-eee6-4f0a-82d8-1575f6c35647",
+      "location": "Solna",
+      "company": "Skandinaviska Enskilda Banken AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12166,10 +12296,10 @@
       "source": "jobtech"
     },
     {
-      "title": "Hands-on CTO",
-      "url": "https://progrits-infospread.teamtailor.com/jobs/8852492-hands-on-cto/applications/new?promotion=2333713-arbetsformedlingen",
-      "location": "Göteborg",
-      "company": "Movement Software AB",
+      "title": "Associate Principal Electrification Consultant",
+      "url": "https://careers-se.icims.com/jobs/129018/associate-principal-electrification-consultant/job?mode=view",
+      "location": "Solna",
+      "company": "Schneider Electric Sverige AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12177,7 +12307,7 @@
     {
       "title": "UX-designer med UI-kompetens  nya externa webbplatser (Arlanda)",
       "url": "https://sorosconsulting.se/2026/12/15/ux-designer-ui-kompetens-arlanda/",
-      "location": "Stockholm",
+      "location": "Sigtuna",
       "company": "Soros Consulting AB",
       "country": "SE",
       "tier": "aggregator",
@@ -12188,6 +12318,33 @@
       "url": "https://sennagroup.se/karriar/ux-designer/",
       "location": "Stockholm",
       "company": "Senna AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Trainee Systemutvecklare Java",
+      "url": "https://skatteverket.varbi.com/se/what:job/jobID:999040/type:job/where:125/apply:1",
+      "location": "Umeå",
+      "company": "Skatteverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Trainee Systemutvecklare Java",
+      "url": "https://skatteverket.varbi.com/se/what:job/jobID:991372/type:job/where:125/apply:1",
+      "location": "Västerås",
+      "company": "Skatteverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Trainee Systemutvecklare",
+      "url": "https://skatteverket.varbi.com/se/what:job/jobID:990761/type:job/where:125/apply:1",
+      "location": "Sundbyberg",
+      "company": "Skatteverket",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12256,24 +12413,6 @@
       "source": "jobtech"
     },
     {
-      "title": "Fullstack Developer – Backstage (Stockholm)",
-      "url": "https://jobs.logikfabriken.se/jobs/8859544-fullstack-developer-backstage-stockholm/applications/new?promotion=2333640-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Logikfabriken AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Atlassiankonsult  offentlig sektor (Göteborg)",
-      "url": "https://sorosconsulting.se/2026/12/09/atlassiankonsult-offentlig-sektor-goteborg/",
-      "location": "Göteborg",
-      "company": "Soros Consulting AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
       "title": "Full Stack Developer Learning Platforms",
       "url": "https://jobs.nordicinvestin.se/jobs/8870467-full-stack-developer-learning-platforms/applications/new?promotion=2340215-arbetsformedlingen",
       "location": "Örebro",
@@ -12287,6 +12426,15 @@
       "url": "https://jobs.smartrecruiters.com/HMGroup/744000166645079-senior-technical-engineer-device-experience-",
       "location": "Stockholm",
       "company": "H & M Hennes & Mauritz GBC AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior iOS Engineer – Video Streaming & Playback",
+      "url": "https://veritaz.se/jobs/senior-ios-engineer-video-streaming-playback-1929?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12319,6 +12467,24 @@
       "source": "jobtech"
     },
     {
+      "title": "Senior Android-utvecklare  AOSP, C++ och Embedded Linux (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/14/senior-android-utvecklare-aosp-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Verification Technical Lead",
+      "url": "https://career55.sapsf.eu/sfcareer/jobreqcareerpvt?jobId=37649&company=volvoinfor&st=C4411F537DBF22F29C06A2CD057F78C36F6FF496",
+      "location": "Göteborg",
+      "company": "Volvo Business Services Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
       "title": "Android Developer Accessible Commerce",
       "url": "https://jobs.nordicinvestin.se/jobs/8870426-android-developer-accessible-commerce/applications/new?promotion=2340143-arbetsformedlingen",
       "location": "Göteborg",
@@ -12328,37 +12494,73 @@
       "source": "jobtech"
     },
     {
-      "title": "Senior Android Developer  AOSP & Embedded Linux",
-      "url": "https://veritaz.se/jobs/senior-android-developer-aosp-embedded-linux-1879",
+      "title": "Nattreceptionist till hotell i Visby",
+      "url": "https://www.recruto.se/apps/listings/view/id/98565/tracking/5",
+      "location": "Gotland",
+      "company": "Top Solution Security Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Funktionell SAP-arkitekt BAE Systems med placeringsort Karlskoga",
+      "url": "https://baesystems.varbi.com/se/what:job/jobID:1002998/type:job/where:125/apply:1",
+      "location": "Karlskoga",
+      "company": "BAE Systems Hägglunds Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "SAP-applikationsspecialist- support och förvaltning placeringsort Karlskoga",
+      "url": "https://baesystems.varbi.com/se/what:job/jobID:1003016/type:job/where:125/apply:1",
+      "location": "Karlskoga",
+      "company": "BAE Systems Hägglunds Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Funktionell SAP-arkitekt BAE Systems med placeringsort Örnsköldsvik",
+      "url": "https://baesystems.varbi.com/se/what:job/jobID:1003004/type:job/where:125/apply:1",
+      "location": "Örnsköldsvik",
+      "company": "BAE Systems Hägglunds Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "SAP-applikationsspecialist support & förvaltning placeringsort Örnsköldsvik",
+      "url": "https://baesystems.varbi.com/se/what:job/jobID:1003021/type:job/where:125/apply:1",
+      "location": "Örnsköldsvik",
+      "company": "BAE Systems Hägglunds Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Hotellreceptionist i Stockholm – extrapass med kort varsel",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859677",
       "location": "Stockholm",
-      "company": "Veritaz AB",
+      "company": "Energy Staffing & Advisement Sweden AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Androidutvecklare",
-      "url": "https://career.deploja.se/jobs/8859966-androidutvecklare/applications/new?promotion=2333714-arbetsformedlingen",
-      "location": "Solna",
-      "company": "Deploja AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Android Developer – AOSP & Embedded Linux",
-      "url": "https://veritaz.se/jobs/senior-android-developer-aosp-embedded-linux-1879?utm_source=arbetsformedlingen",
+      "title": "Hotellreceptionist (jul/nyår), Stockholm – dubbel lön röda dagar!",
+      "url": "https://jobb.rahospitality.se/jobs/8779404-hotellreceptionist-jul-nyar-stockholm-dubbel-lon-roda-dagar/applications/new?promotion=2345981-arbetsformedlingen",
       "location": "Stockholm",
-      "company": "Veritaz AB",
+      "company": "RA Hospitality i Norden AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
     },
     {
-      "title": "Driftsättare",
-      "url": "https://careers.mildef.com/jobs/8786169-driftsattare?promotion=2333522-arbetsformedlingen",
-      "location": "Sigtuna",
-      "company": "MilDef Sweden AB",
+      "title": "Content Creator - Front End & E-Commerce",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857537",
+      "location": "Ängelholm",
+      "company": "Vesani Sweden AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12512,6 +12714,15 @@
       "url": "https://pnty-apply.ponty-system.se/jobway?id=6060&pnty_src=platsbanken",
       "location": "Stockholm",
       "company": "Jobway AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Salesforce Developer Consultant",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847163",
+      "location": "Ale",
+      "company": "Primendro AB",
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
@@ -12740,125 +12951,8 @@
       "country": "SE",
       "tier": "aggregator",
       "source": "jobtech"
-    },
-    {
-      "title": "Business Intelligence Developer Supply Chain",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870628-business-intelligence-developer-supply-chain/applications/new?promotion=2340394-arbetsformedlingen",
-      "location": "Uppsala",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Analytics Engineer Finance Metrics",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870619-analytics-engineer-finance-metrics/applications/new?promotion=2340383-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "IT Operations Engineer AIOps",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870575-it-operations-engineer-aiops/applications/new?promotion=2340352-arbetsformedlingen",
-      "location": "Linköping",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Cloud Storage and Backup Engineer",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870552-cloud-storage-and-backup-engineer/applications/new?promotion=2340317-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Security Officer, Information Security Oversight",
-      "url": "https://careers.nordea.com/job-invite/6924/",
-      "location": "Stockholm",
-      "company": "Nordea Bank Abp, filial i Sverige",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Azure Landing Zone Engineer",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870532-azure-landing-zone-engineer/applications/new?promotion=2340307-arbetsformedlingen",
-      "location": "Örebro",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "VMware Cloud Foundation Engineer",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870523-vmware-cloud-foundation-engineer/applications/new?promotion=2340282-arbetsformedlingen",
-      "location": "Stockholm",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Hotellreceptionister med Opera Cloud sökes vid behov i Stockholm",
-      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31842297",
-      "location": "Stockholm",
-      "company": "Energy Staffing & Advisement Sweden AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Senior Server Engineer",
-      "url": "https://openings.incluso.se/jobs/8866083-senior-server-engineer",
-      "location": "Lund",
-      "company": "Incluso AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "EAM Technical Lead Cloud Platform",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870380-eam-technical-lead-cloud-platform/applications/new?promotion=2340058-arbetsformedlingen",
-      "location": "Malmö",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Go Software Developer Cloud Control Plane",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870337-go-software-developer-cloud-control-plane/applications/new?promotion=2339948-arbetsformedlingen",
-      "location": "Lund",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Network Fabric Engineer EVPN VXLAN",
-      "url": "https://jobs.nordicinvestin.se/jobs/8870323-network-fabric-engineer-evpn-vxlan/applications/new?promotion=2339901-arbetsformedlingen",
-      "location": "Malmö",
-      "company": "Nordic Investin Group Aktiebolag",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
-    },
-    {
-      "title": "Nattreceptionist till hotell i Värmdö",
-      "url": "https://www.recruto.se/apps/listings/view/id/98384/tracking/5",
-      "location": "Värmdö",
-      "company": "Top Solution Security Sverige AB",
-      "country": "SE",
-      "tier": "aggregator",
-      "source": "jobtech"
     }
   ],
-  "aggregators_run_at": "2026-12-16T02:11:54.144727+00:00",
-  "nordic_filter_applied_at": "2026-12-16T02:11:54.206930+00:00"
+  "aggregators_run_at": "2026-12-16T17:01:21.792282+00:00",
+  "nordic_filter_applied_at": "2026-12-16T17:01:21.882846+00:00"
 }
