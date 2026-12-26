@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-26",
+  "added": [
+    {
+      "title": "Revenue Operations Manager, Field Operations - SMB",
+      "url": "https://jobs.ashbyhq.com/legora/d18b37e3-7f22-4f61-9b1c-480ef0a965e9",
+      "location": "Stockholm HQ",
+      "company": "Legora",
+      "country": "SE",
+      "tier": "early",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    },
+    {
+      "title": "Restaurant Assistant – Omami, Gothenburg Central Station",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31900692",
+      "location": "Göteborg",
+      "company": "Omami Central AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    }
+  ],
+  "removed": [
+    {
+      "title": "Senior Backendutvecklare inom Cloud!",
+      "url": "https://pnty-apply.ponty-system.se/friday?id=5605&pnty_src=platsbanken",
+      "location": "Stockholm",
+      "company": "Friday Väst AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Embedded Software Engineer",
+      "url": "https://www.alten.se/career/15776-Mjukvaruutvecklare-Testingenjoerer-ALTEN",
+      "location": "Göteborg",
+      "company": "Alten Sverige Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "AI Product Manager",
+      "url": "https://epiroc-rock-drills-ab.contactrh.com/jobs/9669/44642100",
+      "location": "Örebro",
+      "company": "Epiroc Rock Drills Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Data Scientist to work in our research infrastructure NAD+",
+      "url": "https://web103.reachmee.com/ext/I010/1170/main?site=6&validator=5bbbdcf46766a6e4218ad01c5b0a3c9d&lang=SE&rmpage=job&rmjob=518&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Stockholm",
+      "company": "Riksarkivet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Operationsanalytiker, simulering och modellering",
+      "url": "https://www.aplitrak.com/?adid=c2ltb24ucGV0dGVyc3Nvbi4wMzU0OC4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Linköping",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Doktorand i tillämpad geofysik - maskininlärning för mineralprospektering",
+      "url": "https://uu.varbi.com/se/what:job/jobID:1003696/type:job/where:125/apply:1",
+      "location": "Uppsala",
+      "company": "Uppsala Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "DevOps Engineer",
+      "url": "https://apply.recman.page/job_post.php?id=496429&apply_only&sub_id=1227&path=ams",
+      "location": "Göteborg",
+      "company": "Eccera Professionals AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Installationstekniker",
+      "url": "https://mcf.varbi.com/se/what:job/jobID:1002504/type:job/where:125/apply:1",
+      "location": "Solna",
+      "company": "Myndigheten för civilt försvar",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Radiolänkplanerare",
+      "url": "https://mcf.varbi.com/se/what:job/jobID:1002521/type:job/where:125/apply:1",
+      "location": "Solna",
+      "company": "Myndigheten för civilt försvar",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Product Security Engineer",
+      "url": "https://www.aplitrak.com/?adid=ay5rYWhyZS44MjgzMC4xMzc2NUBzYWFiLmFwbGl0cmFrLmNvbQ",
+      "location": "Lund",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Utvecklingsingenjör inom sensorsystem till Lund",
+      "url": "https://jobb.framtiden.com/jobs/Careers/35955000203269107",
+      "location": "Lund",
+      "company": "Framtiden i Sverige AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Mechatronics Engineer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31875915",
+      "location": "Lund",
+      "company": "NFA Forestry Automation AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Fullstack Developer till Thermia",
+      "url": "https://thermia.varbi.com/se/what:job/jobID:1003357/type:job/where:125/apply:1",
+      "location": "Arvika",
+      "company": "Thermia Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backend Software Developer – IoT och AWS",
+      "url": "https://recruit.agile.nu/apply/jp-e7d1ce7e46526f9d?source=platsbanken",
+      "location": "Karlskrona",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Embedded Software Developer – IoT",
+      "url": "https://recruit.agile.nu/apply/jp-d9df7de5e5c0b46e?source=platsbanken",
+      "location": "Karlskrona",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Fullstackutvecklare",
+      "url": "https://career.deploja.se/jobs/8913231-fullstackutvecklare/applications/new?promotion=2351236-arbetsformedlingen",
+      "location": "Solna",
+      "company": "Deploja AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Mjukvaruutvecklare",
+      "url": "https://skatteverket.varbi.com/se/what:job/jobID:1004513/type:job/where:125/apply:1",
+      "location": "Göteborg",
+      "company": "Skatteverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Project Manager",
+      "url": "https://assaabloy.jobs2web.com/job-invite/53815/",
+      "location": "Malmö",
+      "company": "ASSA ABLOY AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backendutvecklare inom Cloud till högteknologiskt företag",
+      "url": "https://pnty-apply.ponty-system.se/friday?id=5604&pnty_src=platsbanken",
+      "location": "Stockholm",
+      "company": "Friday Väst AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "IT-SPECIALIST INOM WINDOWS SERVER VID MUST",
+      "url": "https://web103.reachmee.com/ext/I005/333/main?site=2&validator=a75fbd88f1b2a3a49de2af9c8b7bc228&lang=SE&rmpage=job&rmjob=51606&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Stockholm",
+      "company": "Försvarsmakten",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior systemutvecklare",
+      "url": "https://skatteverket.varbi.com/se/what:job/jobID:1002280/type:job/where:125/apply:1",
+      "location": "Göteborg",
+      "company": "Skatteverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Frontend / Portal Software Developer – C#/.NET & Blazor",
+      "url": "https://recruit.agile.nu/apply/jp-5ac089b768c7e156?source=platsbanken",
+      "location": "Karlskrona",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior specialist inom klientplattform och applikationsleverans",
+      "url": "https://www.boras.se/4.db3c66418ad09de8f56865b.html?tjanst=8488980425121376757",
+      "location": "Borås",
+      "company": "Borås kommun",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Fitbit Customer Support Specialist Danish and English– Relocation Bulgaria",
+      "url": "https://www.jobseurope.com/jobs/sofia-fitbit-customer-support-specialist-with-danish-and-english-cc6f7838-1ad9-4ebd-a561-9b1f6206f45b",
+      "location": "",
+      "company": "Jobs Europe AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Solutions Consultant with Swedish and English – Relocation Bulgaria",
+      "url": "https://www.jobseurope.com/jobs/sofia-digital-trust-and-safety-specialist-with-swedish-and-english-00308cd7-f4a5-4556-b927-5f5d8a6c2af1",
+      "location": "",
+      "company": "Jobs Europe AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ]
+}
