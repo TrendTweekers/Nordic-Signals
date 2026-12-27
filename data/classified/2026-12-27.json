@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-27",
+  "added": [
+    {
+      "title": "Retail Marketing Manager",
+      "url": "https://polestar.teamtailor.com/jobs/8895255-retail-marketing-manager",
+      "location": "",
+      "company": "Polestar",
+      "country": "SE",
+      "tier": "scale",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    },
+    {
+      "title": "Manager, GTM FP&A\n\nRemote - United States",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4476646009",
+      "location": "",
+      "company": "Oura",
+      "country": "FI",
+      "tier": "growth",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    },
+    {
+      "title": "Senior Javautvecklare till Digitaliseringsmyndigheten",
+      "url": "https://web106.reachmee.com/ext/I002/1361/main?site=6&validator=49c1ae4a76ce099a56b448c781dc7b73&lang=SE&rmpage=job&rmjob=797&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Stockholm",
+      "company": "Post- och Telestyrelsen",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    },
+    {
+      "title": "Nattreceptionist med erfarenhet av Opera Cloud i centrala Stockholm",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31901841",
+      "location": "Stockholm",
+      "company": "Energy Staffing & Advisement Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech",
+      "department": "Other",
+      "specialty": "",
+      "seniority": "Other",
+      "ai_signal": false,
+      "infra_signal": false,
+      "is_relevant": false,
+      "leadership_hire": false,
+      "strategic_signal": "",
+      "summary": ""
+    }
+  ],
+  "removed": [
+    {
+      "title": "Operations Associate, Trust and Safety",
+      "url": "https://careers.wolt.com/en/jobs/1/8443149",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Trust and Safety Associate",
+      "url": "https://careers.wolt.com/en/jobs/1/8173457",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Retail Support Lead\n\nRemote - United States",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4516117009",
+      "location": "",
+      "company": "Oura",
+      "country": "FI",
+      "tier": "growth"
+    },
+    {
+      "title": "Erfaren systemingenjör inriktning kritiska system",
+      "url": "https://www.aplitrak.com/?adid=cy5mbG9nZW4uMDkwNDQuMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
+      "location": "Linköping",
+      "company": "Combitech Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Data Engineer (Retail Portfolio Management)",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31876946",
+      "location": "Stockholm",
+      "company": "NDP IT AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Manager Virtual Platform & Dev Experience",
+      "url": "https://career.coretura.com/jobs/8889568-manager-virtual-platform-dev-experience/applications/new?promotion=2351858-arbetsformedlingen",
+      "location": "Göteborg",
+      "company": "Coretura AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ]
+}
