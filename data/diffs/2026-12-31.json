@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-31",
+  "compared_to": "2026-12-30",
+  "added_count": 25,
+  "removed_count": 43,
+  "added": [
+    {
+      "title": "Business Operations Manager| Polestar Spain",
+      "url": "https://polestar.teamtailor.com/jobs/8956017-business-operations-manager-polestar-spain",
+      "location": "",
+      "company": "Polestar",
+      "country": "SE",
+      "tier": "scale"
+    },
+    {
+      "title": "Key Account Manager",
+      "url": "https://careers.acast.com/jobs/8947953-key-account-manager",
+      "location": "",
+      "company": "Acast",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Market Development Associate",
+      "url": "https://careers.voi.com/jobs/8957330-market-development-associate",
+      "location": "",
+      "company": "Voi",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Fleet Specialist (Hybrid) - Oslo",
+      "url": "https://careers.voi.com/jobs/8955506-fleet-specialist-hybrid-oslo",
+      "location": "",
+      "company": "Voi",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Inventory, Neve Shaanan Haifa",
+      "url": "https://careers.wolt.com/he/jobs/3/8522402",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Marketing Manager, Arab Sector",
+      "url": "https://careers.wolt.com/he/jobs/3/8518460",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Inside Sales Manager",
+      "url": "https://careers.wolt.com/en/jobs/1/8506681",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "(ShIft Lead, Neve Sha'anan ,Haifa) מנהלי משמרת נווה שאנן, חיפה",
+      "url": "https://careers.wolt.com/he/jobs/3/8522861",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Lead AI Architect - Internal Systems",
+      "url": "https://supermetrics.com/careers/jobs/5091052101",
+      "location": "",
+      "company": "Supermetrics",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Senior Customer Experience Program Manager (Maternity Cover)",
+      "url": "https://supermetrics.com/careers/jobs/5090630101",
+      "location": "",
+      "company": "Supermetrics",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Senior Customer Experience Program Manager (Maternity Cover)",
+      "url": "https://supermetrics.com/careers/jobs/5091044101",
+      "location": "",
+      "company": "Supermetrics",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Senior Customer Experience Program Manager (Maternity Cover)",
+      "url": "https://supermetrics.com/careers/jobs/5091047101",
+      "location": "",
+      "company": "Supermetrics",
+      "country": "FI",
+      "tier": "early"
+    },
+    {
+      "title": "Junior Brokerage Operations Specialist",
+      "url": "https://careers.lightyear.com/jobs/8956036-junior-brokerage-operations-specialist",
+      "location": "",
+      "company": "Lightyear",
+      "country": "EE",
+      "tier": "early"
+    },
+    {
+      "title": "Robotikutvecklare, ROS 2 och rörelsestyrning (C++/Python)",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31913262",
+      "location": "Falun",
+      "company": "CALK AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior projektledare inom Fastighetsautomation",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31913234",
+      "location": "Stockholm",
+      "company": "SDC Automation AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Backend Software Developer / IoT (AWS & TypeScript)",
+      "url": "https://www.hykmann.com/careers/jobs/be8c4e81-6009-4644-af09-ccafe1f19b72",
+      "location": "Karlskrona",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior plattformsingenjör Azure och Kubernetes (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/30/plattformsingenjor-azure-kubernetes-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Data Engineer",
+      "url": "https://career55.sapsf.eu/sfcareer/jobreqcareerpvt?jobId=37823&company=volvoinfor&st=8EAA8F1AC775A128F1A476E7843210EC96F02A47",
+      "location": "Göteborg",
+      "company": "Volvo Business Services Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Doktorand - digitala och datadrivna modeller för hållbar byggnadsrenovering",
+      "url": "https://uu.varbi.com/se/what:job/jobID:1006563/type:job/where:125/apply:1",
+      "location": "Uppsala",
+      "company": "Uppsala Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "R&D Mechanical Engineer New product development",
+      "url": "https://careers.abb/sweden/se/job/JR00051558/R-D-Mechanical-Engineer-New-product-development-ABB-Motion",
+      "location": "Västerås",
+      "company": "ABB AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Key Account Manager till Mantum Special i Varberg",
+      "url": "https://jobb.effektiv.se/jobs/8955512-key-account-manager-till-mantum-special-i-varberg?promotion=2369797-arbetsformedlingen",
+      "location": "Varberg",
+      "company": "AB Effektiv Väst",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Svetsare till Uddcomb",
+      "url": "https://www.aplitrak.com/?adid=Y2FyYmVyLjg4MjU4LjEzNzY1QG1hbnBvd2VyZ3JvdXBub3JkaWNzLmFwbGl0cmFrLmNvbQ",
+      "location": "Karlskrona",
+      "company": "Experis AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "ML-ingenjör, robotinlärning (VLA, imitation learning, RL)",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31913249",
+      "location": "Falun",
+      "company": "CALK AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "English and Spanish speaking Account Manager to Linköping",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912596",
+      "location": "Linköping",
+      "company": "TaxiCaller Nordic AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Junior Account Manager (English and Spanish speaking) to Linköping",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912629",
+      "location": "Linköping",
+      "company": "Avenda Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ],
+  "removed": [
+    {
+      "title": "Fleet Specialist (Mechanic)",
+      "url": "https://careers.voi.com/jobs/8914453-fleet-specialist-mechanic",
+      "location": "",
+      "company": "Voi",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Fleet Specialist (Driver) - Early Shift",
+      "url": "https://careers.voi.com/jobs/8914413-fleet-specialist-driver-early-shift",
+      "location": "",
+      "company": "Voi",
+      "country": "SE",
+      "tier": "growth"
+    },
+    {
+      "title": "Legal Engineer - Tax & Consulting",
+      "url": "https://jobs.ashbyhq.com/legora/d2305991-5616-445f-a57c-1331e47090ed",
+      "location": "Denver",
+      "company": "Legora",
+      "country": "SE",
+      "tier": "early"
+    },
+    {
+      "title": "Grocery Shift Lead",
+      "url": "https://careers.wolt.com/en/jobs/1/7946433",
+      "location": "",
+      "company": "Wolt",
+      "country": "FI",
+      "tier": "scale"
+    },
+    {
+      "title": "Commercial Director, Norway",
+      "url": "https://jobs.lever.co/dnb/38a91b16-ae45-48ef-9670-eb908789249b",
+      "location": "OSLO - NORWAY",
+      "company": "DNB",
+      "country": "NO",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior AI Platform Engineer",
+      "url": "https://jobs.tibber.com/jobs/8277004-senior-ai-platform-engineer",
+      "location": "",
+      "company": "Tibber",
+      "country": "NO",
+      "tier": "scale"
+    },
+    {
+      "title": "Senior expert på reglerteknik för bränslecellsfordon",
+      "url": "https://recruit.agile.nu/apply/jp-990b294d8067ffcf?source=platsbanken",
+      "location": "Göteborg",
+      "company": "Agile Resources AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior System Developer / Systems Specialist  C#, SQL & Microservices",
+      "url": "https://www.hykmann.com/careers/jobs/27e828c1-9749-4c50-a21f-93f36b358ca6",
+      "location": "Göteborg",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior System Developer  Java, Kubernetes & Cloud Native Technologies",
+      "url": "https://www.hykmann.com/careers/jobs/f928d420-d6ff-4485-ab48-7dba65ce122b",
+      "location": "Sundsvall",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Developer in Test Orchestration",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44651576",
+      "location": "Stockholm",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Cloud-Native Software Developer",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44651571",
+      "location": "Stockholm",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Configuration Manager",
+      "url": "https://ericsson-ab.contactrh.com/jobs/9669/44651546",
+      "location": "Stockholm",
+      "company": "Ericsson AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior C++ Developer – Sensor Signal Processing for Automated Driving",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899400",
+      "location": "Södertälje",
+      "company": "SkillHuset Sweden AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Systemutvecklare - var med och utveckla viktiga lösningar",
+      "url": "https://trv.heroma.se/prod/TRVpp01/ExternWebbV2/LedigaJobb/EW2PageAnnons.aspx?arenderef=8507162185908498510",
+      "location": "Borlänge",
+      "company": "Trafikverket",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "DevOps-ingenjör Linux och Kubernetes  utvecklingsmiljöer (Solna)",
+      "url": "https://sorosconsulting.se/2026/12/23/devops-ingenjor-linux-kubernetes-solna/",
+      "location": "Solna",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Fullstackutvecklare till Innovativt techbolag",
+      "url": "https://www.nordicrule.se/jobs/25-fullstackutvecklare-till-innovativt-techbolag/?pnty_src=platsbanken",
+      "location": "Stockholm",
+      "company": "Nordicrule AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Applikationssäkerhet och SAST  produktsäkerhetsingenjör (Tumba)",
+      "url": "https://sorosconsulting.se/2026/12/23/produktsakerhetsingenjor-sast-tumba/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior C#/C++-utvecklare  containerisering och AI i en förstudie",
+      "url": "https://sorosconsulting.se/2026/12/23/senior-utvecklare-csharp-cpp-containerisering-landskrona/",
+      "location": "Landskrona",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Är du en skicklig utvecklare med ett genuint teknikintresse?",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898977",
+      "location": "Stockholm",
+      "company": "Omicron Ceti Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "url": "https://career.accelerate-iver.com/jobs/8941325-senior-ai-engineer/applications/new?promotion=2364659-arbetsformedlingen",
+      "location": "Västerås",
+      "company": "Iver Accelerate AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Business Developer - Operational Excellence",
+      "url": "https://jobs.smartrecruiters.com/HMGroup/744000168519407-business-developer-operational-excellence",
+      "location": "Stockholm",
+      "company": "H & M Hennes & Mauritz GBC AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Systemutvecklare inom cyberoperationer",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898636",
+      "location": "Jönköping",
+      "company": "AwSam Tech Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Kodande CTO",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898251",
+      "location": "Göteborg",
+      "company": "WrkNw AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Lineage Engineer  Technical Data Lineage, Metadata & Data Governance",
+      "url": "https://www.hykmann.com/careers/jobs/ef20f800-fd12-46c5-b166-ffdba94077ef",
+      "location": "Stockholm",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Senior Data Engineer  Data Pipelines, OpenLineage & Apache Kafka",
+      "url": "https://www.hykmann.com/careers/jobs/010a1979-ca71-43e0-88e2-4a834e0bbcbe",
+      "location": "Stockholm",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Data Engineer och analytiker för digital plattform (Stockholm)",
+      "url": "https://sorosconsulting.se/2026/12/23/data-engineer-analytiker-digital-plattform-stockholm/",
+      "location": "Stockholm",
+      "company": "Soros Consulting AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Platform Engineer",
+      "url": "https://career.accelerate-iver.com/jobs/8940212-platform-engineer/applications/new?promotion=2361658-arbetsformedlingen",
+      "location": "Jönköping",
+      "company": "Iver Accelerate AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Drifttekniker - Inom Rakel till LFV / Bromma",
+      "url": "https://karriar.poolia.se/jobs/8578768-drifttekniker-inom-rakel-till-lfv-bromma/applications/new?promotion=2365853-arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Poolia AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Engineer – Functional Safety & Instrumentation",
+      "url": "https://veritaz.se/jobs/engineer-functional-safety-instrumentation-2028?utm_source=arbetsformedlingen",
+      "location": "Finspång",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Operations Specialist, Media Intelligence - Stockholm or Copenhagen",
+      "url": "https://careers.mynewsdesk.com/jobs/8941834-operations-specialist-media-intelligence-stockholm-or-copenhagen",
+      "location": "Stockholm",
+      "company": "MyNewsdesk AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Salesforce Solution Engineer – Solution Design & Integration Architecture",
+      "url": "https://veritaz.se/jobs/salesforce-solution-engineer-solution-design-integration-architecture-2004?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Data Architect – Relational Databases & Data Warehouse Modelling",
+      "url": "https://veritaz.se/jobs/data-architect-relational-databases-data-warehouse-modelling-2002?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Doctoral student in Peace and Development Research on war preparedness",
+      "url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK&rmpage=job&rmjob=42260&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Göteborg",
+      "company": "Göteborgs Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Doctoral student in Peace and Development Research focusing on human rights",
+      "url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK&rmpage=job&rmjob=42296&utm_medium=talentech_publishing&utm_source=jobtip",
+      "location": "Göteborg",
+      "company": "Göteborgs Universitet",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "QA/Test Engineer Prisma AI, Lund",
+      "url": "https://www.aplitrak.com/?adid=eWx2YS5zdGFnbGVyLjE1MzQ3LjEzNzY1QGF4aXNjb21tcy5hcGxpdHJhay5jb20",
+      "location": "Lund",
+      "company": "Axis Communications Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "AIRWORTHINESS ENGINEER",
+      "url": "https://scandinavian-airlines-system-sas.contactrh.com/jobs/9669/44650305",
+      "location": "Solna",
+      "company": "Scandinavian Airlines System Denmark -Norway-Swe",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Policy and Research Officer ",
+      "url": "https://dfat-gov.pinpointhq.com/en/postings/93790656-f50e-499c-b643-55ba6adf5a5f",
+      "location": "Stockholm",
+      "company": "Australiska Ambassaden",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Product Manager",
+      "url": "https://www.aplitrak.com/?adid=bS5hbmRlcnNzb24uODA2NDEuMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
+      "location": "Karlskoga",
+      "company": "SAAB Aktiebolag",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Lead Lineage   Technical Data Lineage, OpenLineage & Data Governance",
+      "url": "https://www.hykmann.com/careers/jobs/b67b75df-05b4-4612-acc6-3e7a3ddae2a9",
+      "location": "Stockholm",
+      "company": "Hykmann Global Business Solutions AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Data & Analytics Lead – Master Data, BI & Data Warehouse",
+      "url": "https://veritaz.se/jobs/data-analytics-lead-consultants-master-data-bi-data-warehouse-2019?utm_source=arbetsformedlingen",
+      "location": "Stockholm",
+      "company": "Veritaz AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Microsoft Cloud & Identity Consultant",
+      "url": "https://career.accelerate-iver.com/jobs/8941526-microsoft-cloud-identity-consultant/applications/new?promotion=2365153-arbetsformedlingen",
+      "location": "Malmö",
+      "company": "Iver Accelerate AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "Learning Experience Designer to Tech Academy",
+      "url": "https://jobs.smartrecruiters.com/HMGroup/744000168527028-learning-experience-designer-to-tech-academy",
+      "location": "Stockholm",
+      "company": "H & M Hennes & Mauritz GBC AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    },
+    {
+      "title": "CRM & Marketing Automation Manager",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898576",
+      "location": "Stockholm",
+      "company": "Digital Fans AB",
+      "country": "SE",
+      "tier": "aggregator",
+      "source": "jobtech"
+    }
+  ]
+}
